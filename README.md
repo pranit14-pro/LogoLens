@@ -51,7 +51,15 @@ The full write-up is in [`report/`](report/), and the detailed research log is i
 
 Python 3.10+ with `pandas`, `numpy`, `scikit-learn`, `Pillow` and `openpyxl`.
 
-The scripts read and write files in the **current directory**. To re-run them, copy `pipeline/*.py` and `pipeline/data/*` into one working folder and add `logos/` next to them. Then run `step1` → `step2` → `step3`. See `archive/revision1/code/README.txt` for more detail.
+The scripts read and write files in the **current directory**. To re-run them:
+
+1. Copy `pipeline/*.py` and `pipeline/data/*` into one working folder, and put `logos/` next to them.
+2. Run `python step2_attributes.py`. It measures the 9 design attributes of every logo and writes `attributes.csv`.
+3. Run `python step3_model.py`. It fits Models A and B and writes `model_weights.csv`, `model_fit.csv`, `predictions.csv` and `survey_pairs.csv`.
+
+You can skip `step1_extract_split.py`. It extracts the logos from the original source document, which is not included here because of its size. Its outputs (`brands.csv` and the 697 logos in `logos/`) are already in the repository. See `archive/revision1/code/README.txt` for more detail.
+
+**Where the data is:** the main study data (brands, attributes, AI-rater scores, model weights and fit, predictions, survey pairs) is in `pipeline/data/`. The results workbooks are in `results/`. Survey data and results are in `survey_wave1/`, `survey_wave2/` and `classmate_check/`.
 
 `survey_wave2/conjoint_n29/run.py` and `survey_wave2/combined_model/run.py` need the raw wave-2 survey export. That file is not published (see Privacy), so they are included to show the method, and their outputs are in the same folders.
 
