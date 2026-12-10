@@ -1,0 +1,698 @@
+brand_id,brand,industry,in_study,split,old_in_study
+1,24 Hour Fitness,Fitness & sports goods,False,,False
+2,24TVShow,"Entertainment titles (shows, films, games)",False,,False
+3,300 (the movie),"Entertainment titles (shows, films, games)",False,,False
+4,7UP,Beverages – non-alcoholic,True,test,True
+5,A and W Root Beer,Beverages – non-alcoholic,True,test,True
+6,ABC,Media: TV networks & publishing,False,,False
+7,Abercrombie & Fitch,"Fashion, apparel & footwear",True,test,True
+8,Absolut,Beverages – alcoholic,False,,False
+9,Acer,"Tech, electronics & gaming hardware",False,,False
+10,Acura,Automotive,False,,True
+11,Adidas,"Fashion, apparel & footwear",True,train,True
+12,Advil,Health & pharma,False,,False
+13,Aéropostale,"Fashion, apparel & footwear",True,test,True
+14,Aetna,Health & pharma,False,,False
+15,AIG,"Banking, finance & insurance",False,,False
+16,AirTran,Travel & hospitality,False,,False
+17,Ajax,Household & cleaning,False,,False
+18,Alamo,Travel & hospitality,False,,False
+19,Alaska Air,Travel & hospitality,False,,False
+20,Albertsons,Retail stores & grocery,False,,False
+21,Aleve,Health & pharma,False,,False
+22,Allstate,"Banking, finance & insurance",False,,False
+23,Always,Beauty & personal care,True,test,False
+24,Amazing Race,"Entertainment titles (shows, films, games)",False,,False
+25,Amazondotcom,Retail stores & grocery,False,,False
+26,AMC Theater,Media: TV networks & publishing,False,,False
+27,AMD,"Tech, electronics & gaming hardware",False,,False
+28,American Airlines,Travel & hospitality,False,,False
+29,American Eagle,"Fashion, apparel & footwear",True,train,True
+30,American Express,"Banking, finance & insurance",False,,False
+31,American Idol,"Entertainment titles (shows, films, games)",False,,False
+32,America's Got Talent,"Entertainment titles (shows, films, games)",False,,False
+33,America's Next Top Model,"Entertainment titles (shows, films, games)",False,,False
+34,Amtrak,Travel & hospitality,False,,False
+35,Anheuser Busch,Beverages – alcoholic,False,,False
+36,Ann Taylor,"Fashion, apparel & footwear",True,train,True
+37,AOL,Internet & online services,False,,False
+38,Apple,"Tech, electronics & gaming hardware",False,,False
+39,Applebees,Restaurants & fast food,False,,False
+40,Aquafina,Beverages – non-alcoholic,True,test,True
+41,Arbys,Restaurants & fast food,False,,False
+42,Arizona Beverage,Beverages – non-alcoholic,True,train,True
+43,Arm And Hammer,Household & cleaning,False,,False
+44,Armani,"Fashion, apparel & footwear",True,test,True
+45,Ashley Furniture,Retail stores & grocery,False,,False
+46,AT&T,Telecom & cable,False,,False
+47,Atlanta Braves,Sports leagues & teams,False,,False
+48,Audi,Automotive,False,,True
+49,Aussie Conditioner,Beauty & personal care,True,test,False
+50,Autozone,Automotive,False,,True
+51,Aveda,Beauty & personal care,True,test,False
+52,AVEENO,Beauty & personal care,True,train,False
+53,Avis Rental Cars,Travel & hospitality,False,,False
+54,AVON,Beauty & personal care,True,train,False
+55,AXE,Beauty & personal care,True,train,False
+56,Babies R Us,Retail stores & grocery,False,,False
+57,Baby Phat,"Fashion, apparel & footwear",True,train,True
+58,Bacardi,Beverages – alcoholic,False,,False
+59,Bally Fitness,Fitness & sports goods,False,,False
+60,Banana Republic,"Fashion, apparel & footwear",True,train,True
+61,Band Aid,Beauty & personal care,True,test,False
+62,Bank of America,"Banking, finance & insurance",False,,False
+63,Banquet,Packaged food & snacks,True,train,True
+64,Barnes & Noble,Retail stores & grocery,False,,False
+65,Bath & Body Works,Beauty & personal care,True,train,False
+66,Bayer,Health & pharma,False,,False
+67,BB&T Bank,"Banking, finance & insurance",False,,False
+68,BBC,Media: TV networks & publishing,False,,False
+69,Bed Bath & Beyond,Retail stores & grocery,False,,False
+70,Behr Paint,Household & cleaning,False,,False
+71,Belk,Retail stores & grocery,False,,False
+72,Benadryl,Health & pharma,False,,False
+73,Bertolli,Packaged food & snacks,True,test,True
+74,Best Buy,Retail stores & grocery,False,,False
+75,Best Western,Travel & hospitality,False,,False
+76,BET,Media: TV networks & publishing,False,,False
+77,Betty Crocker,Packaged food & snacks,True,train,True
+78,Big Brother,"Entertainment titles (shows, films, games)",False,,False
+79,Big Lots,Retail stores & grocery,False,,False
+80,BJs,Retail stores & grocery,False,,False
+81,Black & Decker,Home appliances & tools,False,,False
+82,Blackberry,"Tech, electronics & gaming hardware",False,,False
+83,Blockbuster,Retail stores & grocery,False,,False
+84,Bloomingdales,Retail stores & grocery,False,,False
+86,Blue Cross/Blue Shield,Health & pharma,False,,False
+87,BMW,Automotive,False,,True
+88,Bob Evans,Restaurants & fast food,False,,False
+89,Boost Mobile,Telecom & cable,False,,False
+90,Borders,Retail stores & grocery,False,,False
+91,Bose,"Tech, electronics & gaming hardware",False,,False
+92,Boston Celtics,Sports leagues & teams,False,,False
+93,Boston Market,Restaurants & fast food,False,,False
+94,Boston Red Sox,Sports leagues & teams,False,,False
+95,Breyers Ice Cream,Packaged food & snacks,True,train,True
+96,BrightHouse,Telecom & cable,False,,False
+97,British Airways,Travel & hospitality,False,,False
+98,Brother,"Tech, electronics & gaming hardware",False,,False
+99,Bud Light,Beverages – alcoholic,False,,False
+100,Budget Car Rental,Travel & hospitality,False,,False
+101,Budweiser,Beverages – alcoholic,False,,False
+102,Buick,Automotive,False,,True
+103,Burger King,Restaurants & fast food,False,,False
+104,Butterball,Packaged food & snacks,True,train,True
+105,Cadillac,Automotive,False,,True
+106,Call of Duty (the video game),"Entertainment titles (shows, films, games)",False,,False
+107,Campbell,Packaged food & snacks,True,test,True
+108,Canada Dry,Beverages – non-alcoholic,True,train,True
+109,Canon,"Tech, electronics & gaming hardware",False,,False
+110,Capital One,"Banking, finance & insurance",False,,False
+111,Captain Morgan,Beverages – alcoholic,False,,False
+112,Caress,Beauty & personal care,True,test,False
+113,Carnival Cruise Lines,Travel & hospitality,False,,False
+114,Cars (the movie),"Entertainment titles (shows, films, games)",False,,False
+115,Carters,"Fashion, apparel & footwear",True,test,True
+116,Cartoon Network,Media: TV networks & publishing,False,,False
+117,Cascade,Household & cleaning,False,,False
+118,CBS,Media: TV networks & publishing,False,,False
+119,Cellular One,Telecom & cable,False,,False
+120,Chanel,"Fashion, apparel & footwear",True,train,True
+121,Charles Schwab,"Banking, finance & insurance",False,,False
+122,Charmin,Beauty & personal care,True,train,False
+123,Charter Communications,Telecom & cable,False,,False
+124,Cheer,Household & cleaning,False,,False
+125,Cheerios,Packaged food & snacks,True,train,True
+126,Cheesecake Factory,Restaurants & fast food,False,,False
+127,Cheetos,Packaged food & snacks,True,train,True
+128,Cherry Coke,Beverages – non-alcoholic,True,train,True
+129,Chevrolet,Automotive,False,,True
+130,Chicago Cubs,Sports leagues & teams,False,,False
+131,Chick-Fil-A,Restaurants & fast food,False,,False
+132,Chicos,"Fashion, apparel & footwear",True,train,True
+133,Children's Place,"Fashion, apparel & footwear",True,train,True
+134,Chilis,Restaurants & fast food,False,,False
+135,Chipotle,Restaurants & fast food,False,,False
+136,Chrysler,Automotive,False,,True
+137,Cigna,Health & pharma,False,,False
+138,Circuit City,Retail stores & grocery,False,,False
+139,Citibank,"Banking, finance & insurance",False,,False
+140,Citizens Bank,"Banking, finance & insurance",False,,False
+141,Claires,"Fashion, apparel & footwear",True,train,True
+142,Clairol,Beauty & personal care,True,train,False
+143,Claritin,Health & pharma,False,,False
+144,Clean & Clear,Beauty & personal care,True,test,False
+145,Clinique,Beauty & personal care,True,test,False
+146,Clorox,Household & cleaning,False,,False
+147,Closer,"Entertainment titles (shows, films, games)",False,,False
+148,CNBC,Media: TV networks & publishing,False,,False
+149,CNN,Media: TV networks & publishing,False,,False
+150,Coach,"Fashion, apparel & footwear",True,test,True
+151,Coca-Cola,Beverages – non-alcoholic,True,train,True
+152,Coca-Cola Diet,Beverages – non-alcoholic,True,train,True
+153,Coca-Cola Zero,Beverages – non-alcoholic,True,test,True
+154,Colgate,Beauty & personal care,True,test,False
+155,Comcast,Telecom & cable,False,,False
+156,Comedy Central,Media: TV networks & publishing,False,,False
+157,Comfort Inn,Travel & hospitality,False,,False
+158,Compaq,"Tech, electronics & gaming hardware",False,,False
+159,Continental Airlines,Travel & hospitality,False,,False
+160,Converse,"Fashion, apparel & footwear",True,train,True
+161,Coors,Beverages – alcoholic,False,,False
+162,Coors Light,Beverages – alcoholic,False,,False
+163,Corona,Beverages – alcoholic,False,,False
+164,Corvette,Automotive,False,,True
+165,Costco,Retail stores & grocery,False,,False
+166,CoverGirl,Beauty & personal care,True,test,False
+167,Cox,Telecom & cable,False,,False
+168,Cracker Barrel,Restaurants & fast food,False,,False
+169,Creative Labs,"Tech, electronics & gaming hardware",False,,False
+170,Crest,Beauty & personal care,True,train,False
+171,Cricket,Telecom & cable,False,,False
+172,Criminal Minds,"Entertainment titles (shows, films, games)",False,,False
+173,Crystal Light,Beverages – non-alcoholic,True,train,True
+174,CSI,"Entertainment titles (shows, films, games)",False,,False
+175,Curves,Fitness & sports goods,False,,False
+176,CVS,Retail stores & grocery,False,,False
+177,Dairy Queen,Restaurants & fast food,False,,False
+178,Dancing with the Stars,"Entertainment titles (shows, films, games)",False,,False
+179,Dannon,Packaged food & snacks,True,train,True
+180,Dasani Water,Beverages – non-alcoholic,True,train,True
+181,Dawn,Household & cleaning,False,,False
+182,Days Inn,Travel & hospitality,False,,False
+183,Deal or No Deal,"Entertainment titles (shows, films, games)",False,,False
+184,Degree,Beauty & personal care,True,train,False
+185,Del Monte,Packaged food & snacks,True,test,True
+186,Dell,"Tech, electronics & gaming hardware",False,,False
+187,Delta Airlines,Travel & hospitality,False,,False
+188,Dennys,Restaurants & fast food,False,,False
+189,Desperate Housewives,"Entertainment titles (shows, films, games)",False,,False
+190,Dial Soap,Beauty & personal care,True,train,False
+191,Dick's Sports,Retail stores & grocery,False,,False
+192,Diet Mountain Dew,Beverages – non-alcoholic,True,test,True
+193,Diet Pepsi,Beverages – non-alcoholic,True,test,True
+194,Digiorno,Packaged food & snacks,True,train,True
+195,Dillards,Retail stores & grocery,False,,False
+196,DirectTV,Telecom & cable,False,,False
+197,Discover Card,"Banking, finance & insurance",False,,False
+198,Discovery Channel,Media: TV networks & publishing,False,,False
+199,Dish Network,Telecom & cable,False,,False
+200,Disney,Media: TV networks & publishing,False,,False
+201,Dodge,Automotive,False,,True
+202,Dolce & Gabbana,"Fashion, apparel & footwear",True,train,True
+203,Dole,Packaged food & snacks,True,train,True
+204,Dominos Pizza,Restaurants & fast food,False,,False
+205,Doritos,Packaged food & snacks,True,test,True
+206,Dove (Personal Care),Beauty & personal care,True,train,False
+207,Dow Jones,"Banking, finance & insurance",False,,False
+208,Downy,Household & cleaning,False,,False
+209,Dr Pepper,Beverages – non-alcoholic,True,test,True
+210,Dr Pepper Diet,Beverages – non-alcoholic,True,test,True
+211,Dunkin Donuts,Restaurants & fast food,False,,False
+212,E!,Media: TV networks & publishing,False,,False
+213,Ebay,Retail stores & grocery,False,,False
+214,Eddie Bauer,"Fashion, apparel & footwear",True,train,True
+215,Edward Jones,"Banking, finance & insurance",False,,False
+216,emachines,"Tech, electronics & gaming hardware",False,,False
+217,Enfamil,Packaged food & snacks,True,train,True
+218,Enterprise Car Rental,Travel & hospitality,False,,False
+219,Epson,"Tech, electronics & gaming hardware",False,,False
+220,ER,"Entertainment titles (shows, films, games)",False,,False
+221,ESPN,Media: TV networks & publishing,False,,False
+222,Estee Lauder,Beauty & personal care,True,test,False
+223,Etrade,"Banking, finance & insurance",False,,False
+224,Everybody Loves Raymond,"Entertainment titles (shows, films, games)",False,,False
+225,Excedrin,Health & pharma,False,,False
+226,Expedia,Travel & hospitality,False,,False
+227,ExxonMobil,Other,False,,False
+228,FaceBook,Internet & online services,False,,False
+229,Family Guy,"Entertainment titles (shows, films, games)",False,,False
+230,Fanta,Beverages – non-alcoholic,True,test,True
+231,Febreze,Household & cleaning,False,,False
+232,Ferrari,Automotive,False,,True
+233,Fidelity Investments,"Banking, finance & insurance",False,,False
+234,Fifth Third Bank,"Banking, finance & insurance",False,,False
+235,Firestone,Automotive,False,,True
+236,Fisher Price,Toys & kids,False,,False
+237,Folgers Coffee,Beverages – non-alcoholic,True,train,True
+238,Food Network,Media: TV networks & publishing,False,,False
+239,Foot Locker,"Fashion, apparel & footwear",True,train,True
+240,Ford,Automotive,False,,True
+241,Forever 21,"Fashion, apparel & footwear",True,train,True
+242,Fox,Media: TV networks & publishing,False,,False
+243,Fox News,Media: TV networks & publishing,False,,False
+244,Fred Meyer,Retail stores & grocery,False,,False
+245,Fresca,Beverages – non-alcoholic,True,train,True
+246,Friends,"Entertainment titles (shows, films, games)",False,,False
+247,Fringe (TV Show),"Entertainment titles (shows, films, games)",False,,False
+248,Frito Lay,Packaged food & snacks,True,test,True
+249,Frontier Airlines,Travel & hospitality,False,,False
+250,Fuji,"Tech, electronics & gaming hardware",False,,False
+251,Gain,Household & cleaning,False,,False
+252,GAP,"Fashion, apparel & footwear",True,test,True
+253,GAP Baby,"Fashion, apparel & footwear",True,train,True
+254,Garmin,"Tech, electronics & gaming hardware",False,,False
+255,Garnier Fructis,Beauty & personal care,True,train,False
+256,Gateway Computer,"Tech, electronics & gaming hardware",False,,False
+257,Gatorade,Beverages – non-alcoholic,True,train,True
+258,GE,"Tech, electronics & gaming hardware",False,,False
+259,GEICO,"Banking, finance & insurance",False,,False
+260,General Hospital,"Entertainment titles (shows, films, games)",False,,False
+261,General Mills,Packaged food & snacks,True,train,True
+262,Gerber,Packaged food & snacks,True,train,True
+263,Giant Eagle,Retail stores & grocery,False,,False
+264,Giant Food,Retail stores & grocery,False,,False
+265,Gillette,Beauty & personal care,True,train,False
+266,GM,Automotive,False,,True
+267,GMC,Automotive,False,,True
+268,GNC,Retail stores & grocery,False,,False
+269,Good Year Tires,Automotive,False,,True
+270,Google,Internet & online services,False,,False
+271,Gossip Girls,"Entertainment titles (shows, films, games)",False,,False
+272,Graco,Toys & kids,False,,False
+273,Grand Theft Auto (the video game),"Entertainment titles (shows, films, games)",False,,False
+274,Great Value,Packaged food & snacks,True,train,True
+275,Grey Goose,Beverages – alcoholic,False,,False
+276,Greys Anatomy,"Entertainment titles (shows, films, games)",False,,False
+277,Gucci,"Fashion, apparel & footwear",True,train,True
+278,Guinness,Beverages – alcoholic,False,,False
+279,Guitar Hero (the video game),"Entertainment titles (shows, films, games)",False,,False
+280,Gymboree,"Fashion, apparel & footwear",True,train,True
+281,H&M,"Fashion, apparel & footwear",True,train,True
+282,H&R Block,"Banking, finance & insurance",False,,False
+283,Hallmark,Media: TV networks & publishing,False,,False
+284,Halo (the video game),"Entertainment titles (shows, films, games)",False,,False
+285,Hampton Inn,Travel & hospitality,False,,False
+286,Hancock (the movie),"Entertainment titles (shows, films, games)",False,,False
+287,Harley Davidson,Automotive,False,,True
+288,Harry Potter,"Entertainment titles (shows, films, games)",False,,False
+289,HBO,Media: TV networks & publishing,False,,False
+290,Head & Shoulders,Beauty & personal care,True,test,False
+291,Healthy Choice,Packaged food & snacks,True,train,True
+292,HEB Grocery,Retail stores & grocery,False,,False
+293,Heineken,Beverages – alcoholic,False,,False
+294,Heinz,Packaged food & snacks,True,test,True
+295,Hells Kitchen,"Entertainment titles (shows, films, games)",False,,False
+296,Herbal Essence,Beauty & personal care,True,train,False
+297,Heroes (TV show),"Entertainment titles (shows, films, games)",False,,False
+298,Hershey,Packaged food & snacks,True,train,True
+299,Hertz,Travel & hospitality,False,,False
+300,Hilton,Travel & hospitality,False,,False
+301,Holiday Inn,Travel & hospitality,False,,False
+302,Hollister,"Fashion, apparel & footwear",True,train,True
+303,Home Depot,Retail stores & grocery,False,,False
+304,Honda,Automotive,False,,True
+305,Hoover,Home appliances & tools,False,,False
+306,Hostess,Packaged food & snacks,True,test,True
+307,Hot Topic,"Fashion, apparel & footwear",True,train,True
+308,Hot/Lean Pockets,Packaged food & snacks,True,test,True
+309,House (TV Show),"Entertainment titles (shows, films, games)",False,,False
+310,HP,"Tech, electronics & gaming hardware",False,,False
+311,HSBC,"Banking, finance & insurance",False,,False
+312,Huggies,Beauty & personal care,True,train,False
+313,Humana Healthcare,Health & pharma,False,,False
+314,Hunts,Packaged food & snacks,True,train,True
+315,Hyatt,Travel & hospitality,False,,False
+316,Hyundai,Automotive,False,,True
+317,I am Legend (the movie),"Entertainment titles (shows, films, games)",False,,False
+318,IBM,"Tech, electronics & gaming hardware",False,,False
+319,Ibuprofen,Health & pharma,False,,False
+320,Ihop,Restaurants & fast food,False,,False
+321,Ikea,Retail stores & grocery,False,,False
+322,Incredible Hulk (the movie),"Entertainment titles (shows, films, games)",False,,False
+323,Indiana Jones (the movie),"Entertainment titles (shows, films, games)",False,,False
+324,Infiniti,Automotive,False,,True
+325,ING Direct,"Banking, finance & insurance",False,,False
+326,Intel,"Tech, electronics & gaming hardware",False,,False
+327,iPhone,"Tech, electronics & gaming hardware",False,,False
+328,iPod,"Tech, electronics & gaming hardware",False,,False
+329,Irish Spring,Beauty & personal care,True,train,False
+330,Iron Man (the movie),"Entertainment titles (shows, films, games)",False,,False
+331,itunes,Internet & online services,False,,False
+332,Ivory,Beauty & personal care,True,train,False
+333,Jack Daniels,Beverages – alcoholic,False,,False
+334,Jack in the Box,Restaurants & fast food,False,,False
+335,Jaguar,Automotive,False,,True
+336,JC Penney,Retail stores & grocery,False,,False
+337,JCrew,"Fashion, apparel & footwear",True,train,True
+338,Jeep,Automotive,False,,True
+339,Jello,Packaged food & snacks,True,train,True
+340,Jeopardy,"Entertainment titles (shows, films, games)",False,,False
+341,Jergens,Beauty & personal care,True,train,False
+342,Jet Blue,Travel & hospitality,False,,False
+343,Jiffy Lube,Automotive,False,,True
+344,JoAnn Fabrics,Retail stores & grocery,False,,False
+345,Johnson & Johnson,Beauty & personal care,True,train,False
+346,Jose Cuervo,Beverages – alcoholic,False,,False
+347,JP Morgan Chase,"Banking, finance & insurance",False,,False
+348,Juicy Juice,Beverages – non-alcoholic,True,test,True
+349,Juno (the movie),"Entertainment titles (shows, films, games)",False,,False
+350,Kaiser Permanente,Health & pharma,False,,False
+351,Kelloggs,Packaged food & snacks,True,train,True
+352,Kenmore,Home appliances & tools,False,,False
+353,KFC,Restaurants & fast food,False,,False
+354,Kia,Automotive,False,,True
+355,Kitchen Aid,Home appliances & tools,False,,False
+356,Kleenex,Beauty & personal care,True,train,False
+357,Kmart,Retail stores & grocery,False,,False
+358,Kodak,"Tech, electronics & gaming hardware",False,,False
+359,Kohls,Retail stores & grocery,False,,False
+360,KoolAid,Beverages – non-alcoholic,True,train,True
+361,Kotex,Beauty & personal care,True,train,False
+362,Kraft,Packaged food & snacks,True,test,True
+363,Kroger,Retail stores & grocery,False,,False
+364,LA Lakers,Sports leagues & teams,False,,False
+365,Lamborghini,Automotive,False,,True
+366,Lancome,Beauty & personal care,True,train,False
+367,Land Rover/Range Rover,Automotive,False,,True
+368,Lane Bryant,"Fashion, apparel & footwear",True,test,True
+369,Law And Order,"Entertainment titles (shows, films, games)",False,,False
+370,Lays Chips,Packaged food & snacks,True,train,True
+371,La-Z-Boy,Home appliances & tools,False,,False
+372,Lean Cuisine,Packaged food & snacks,True,train,True
+373,LeapFrog,Toys & kids,False,,False
+374,Lego,Toys & kids,False,,False
+375,Levis,"Fashion, apparel & footwear",True,train,True
+376,Lexmark,"Tech, electronics & gaming hardware",False,,False
+377,Lexus,Automotive,False,,True
+378,LG,"Tech, electronics & gaming hardware",False,,False
+379,Lifetime Television,Media: TV networks & publishing,False,,False
+380,Lincoln,Automotive,False,,True
+381,Lipitor,Health & pharma,False,,False
+382,Lipton,Beverages – non-alcoholic,True,train,True
+383,Listerine,Beauty & personal care,True,train,False
+384,Little Tikes,Toys & kids,False,,False
+385,Long John Silvers,Restaurants & fast food,False,,False
+386,Loreal,Beauty & personal care,True,test,False
+387,Lost,"Entertainment titles (shows, films, games)",False,,False
+388,Louis Vuitton,"Fashion, apparel & footwear",True,train,True
+389,Lowes,Retail stores & grocery,False,,False
+390,Luvs,Beauty & personal care,True,train,False
+391,Lysol,Household & cleaning,False,,False
+392,M&M,Packaged food & snacks,True,test,True
+393,Macys,Retail stores & grocery,False,,False
+394,Marie Callender,Packaged food & snacks,True,train,True
+395,Marriott,Travel & hospitality,False,,False
+396,Marshalls,Retail stores & grocery,False,,False
+397,Mary Kay,Beauty & personal care,True,test,False
+398,Mastercard,"Banking, finance & insurance",False,,False
+399,Mattel,Toys & kids,False,,False
+400,Maxwell House,Beverages – non-alcoholic,True,test,True
+401,Maybelline,Beauty & personal care,True,test,False
+402,Maytag,Home appliances & tools,False,,False
+403,Mazda,Automotive,False,,True
+404,McDonalds,Restaurants & fast food,False,,False
+405,Medicare/Medicaid,Health & pharma,False,,False
+406,Meijer,Retail stores & grocery,False,,False
+407,Menards,Retail stores & grocery,False,,False
+408,Mercedes Benz,Automotive,False,,True
+409,Merck,Health & pharma,False,,False
+410,Mercury,Automotive,False,,True
+411,Merrill Lynch,"Banking, finance & insurance",False,,False
+412,MetLife,"Banking, finance & insurance",False,,False
+413,Michelob,Beverages – alcoholic,False,,False
+414,Microsoft,"Tech, electronics & gaming hardware",False,,False
+415,Mikes Hard Lemonade,Beverages – alcoholic,False,,False
+416,Miller Brewing,Beverages – alcoholic,False,,False
+417,Miller Lite,Beverages – alcoholic,False,,False
+418,Mini Cooper,Automotive,False,,True
+419,Minute Maid,Beverages – non-alcoholic,True,train,True
+420,Mitsubishi,Automotive,False,,True
+421,MLB (Major Baseball League),Sports leagues & teams,False,,False
+422,Money Magazine,Media: TV networks & publishing,False,,False
+423,Monster Energy Drink,Beverages – non-alcoholic,True,train,True
+424,Morgan Stanley/Dean Witter,"Banking, finance & insurance",False,,False
+425,Motorola,"Tech, electronics & gaming hardware",False,,False
+426,Motorola Razr,"Tech, electronics & gaming hardware",False,,False
+427,Motrin,Health & pharma,False,,False
+428,Mountain Dew,Beverages – non-alcoholic,True,train,True
+429,Mr Clean,Household & cleaning,False,,False
+430,MSN,Internet & online services,False,,False
+431,MSNBC,Media: TV networks & publishing,False,,False
+432,MTV,Media: TV networks & publishing,False,,False
+433,Mug Root Beer,Beverages – non-alcoholic,True,train,True
+434,MySpace.com,Internet & online services,False,,False
+435,Nabisco,Packaged food & snacks,True,train,True
+436,Napa,Automotive,False,,True
+437,NASCAR,Sports leagues & teams,False,,False
+438,National City Bank,"Banking, finance & insurance",False,,False
+439,NBA,Sports leagues & teams,False,,False
+440,NBC,Media: TV networks & publishing,False,,False
+441,NCAA,Sports leagues & teams,False,,False
+442,NCIS,"Entertainment titles (shows, films, games)",False,,False
+443,Nestea,Beverages – non-alcoholic,True,train,True
+444,Nestle,Packaged food & snacks,True,train,True
+445,NetFlix,Internet & online services,False,,False
+446,Neutrogena,Beauty & personal care,True,train,False
+447,New Balance,"Fashion, apparel & footwear",True,test,True
+448,New England Patriots,Sports leagues & teams,False,,False
+449,NFL (National Football League),Sports leagues & teams,False,,False
+450,NHL (National Hockey League),Sports leagues & teams,False,,False
+451,Nickelodeon,Media: TV networks & publishing,False,,False
+452,Nike,"Fashion, apparel & footwear",True,train,True
+453,Nikon,"Tech, electronics & gaming hardware",False,,False
+454,Nintendo,"Tech, electronics & gaming hardware",False,,False
+455,Nintendo DS/DSLite,"Tech, electronics & gaming hardware",False,,False
+456,Nissan,Automotive,False,,True
+457,Nivea,Beauty & personal care,True,test,False
+458,Nokia,"Tech, electronics & gaming hardware",False,,False
+459,Nordstrom,Retail stores & grocery,False,,False
+460,Norton/Symantec,"Tech, electronics & gaming hardware",False,,False
+461,Noxzema,Beauty & personal care,True,train,False
+462,NY Giants,Sports leagues & teams,False,,False
+463,NY Mets,Sports leagues & teams,False,,False
+464,NY Times,Media: TV networks & publishing,False,,False
+465,NY Yankees,Sports leagues & teams,False,,False
+466,Ocean Spray,Beverages – non-alcoholic,True,train,True
+467,Office Depot,Retail stores & grocery,False,,False
+468,Oil of Olay,Beauty & personal care,True,train,False
+469,Old Navy,"Fashion, apparel & footwear",True,test,True
+470,Old Spice,Beauty & personal care,True,train,False
+471,Olive Garden,Restaurants & fast food,False,,False
+472,One Tree Hill,"Entertainment titles (shows, films, games)",False,,False
+473,Oprah,Media: TV networks & publishing,False,,False
+474,Orbitz,Travel & hospitality,False,,False
+475,Oreos,Packaged food & snacks,True,train,True
+476,Oscar Mayer,Packaged food & snacks,True,train,True
+477,OshKosh,"Fashion, apparel & footwear",True,train,True
+478,Outback Steakhouse,Restaurants & fast food,False,,False
+479,Overstock.com,Retail stores & grocery,False,,False
+480,Oxy Clean,Household & cleaning,False,,False
+481,P&G,Household & cleaning,False,,False
+482,Pac Sun (Pacific Sunwear),"Fashion, apparel & footwear",True,train,True
+483,Palm/Treo,"Tech, electronics & gaming hardware",False,,False
+484,Palmolive,Household & cleaning,False,,False
+485,Pampers,Beauty & personal care,True,train,False
+486,Panasonic,"Tech, electronics & gaming hardware",False,,False
+487,Panda Express,Restaurants & fast food,False,,False
+488,Panera,Restaurants & fast food,False,,False
+489,Pantene,Beauty & personal care,True,test,False
+490,Papa Johns,Restaurants & fast food,False,,False
+491,Pathmark,Retail stores & grocery,False,,False
+492,Patron Tequila,Beverages – alcoholic,False,,False
+493,PayLess,"Fashion, apparel & footwear",True,test,True
+494,PBS,Media: TV networks & publishing,False,,False
+495,People Magazine,Media: TV networks & publishing,False,,False
+496,Pep Boys,Automotive,False,,True
+497,Pepsi,Beverages – non-alcoholic,True,train,True
+498,Perdue Chicken,Packaged food & snacks,True,train,True
+499,Pet Smart,Retail stores & grocery,False,,False
+500,PF Chang,Restaurants & fast food,False,,False
+501,Pfizer,Health & pharma,False,,False
+502,Phillips Magnavox,"Tech, electronics & gaming hardware",False,,False
+503,Pier 1 Imports,Retail stores & grocery,False,,False
+504,Pillsbury,Packaged food & snacks,True,train,True
+505,Pine Sol,Household & cleaning,False,,False
+506,Pioneer,"Tech, electronics & gaming hardware",False,,False
+507,Pirates of the caribbean (the movie),"Entertainment titles (shows, films, games)",False,,False
+508,Pittsburgh Steelers,Sports leagues & teams,False,,False
+509,Pizza Hut,Restaurants & fast food,False,,False
+510,Playskool,Toys & kids,False,,False
+511,PlayStation 2,"Tech, electronics & gaming hardware",False,,False
+512,PlayStation 3,"Tech, electronics & gaming hardware",False,,False
+513,Playtex,Beauty & personal care,True,train,False
+514,Pledge,Household & cleaning,False,,False
+515,Poland Spring,Beverages – non-alcoholic,True,train,True
+516,Polo,"Fashion, apparel & footwear",True,train,True
+517,Pontiac,Automotive,False,,True
+518,Popeyes,Restaurants & fast food,False,,False
+519,Porsche,Automotive,False,,True
+520,Post Cereal,Packaged food & snacks,True,train,True
+521,Pottery Barn,Retail stores & grocery,False,,False
+522,Powerade,Beverages – non-alcoholic,True,train,True
+523,Prada,"Fashion, apparel & footwear",True,train,True
+524,Prego,Packaged food & snacks,True,train,True
+525,Priceline.com,Travel & hospitality,False,,False
+526,Prilosec,Health & pharma,False,,False
+527,Princess Cruises,Travel & hospitality,False,,False
+528,Prison Break,"Entertainment titles (shows, films, games)",False,,False
+529,ProActiv,Beauty & personal care,True,train,False
+530,Propel Fitness Water,Beverages – non-alcoholic,True,train,True
+531,Prudential,"Banking, finance & insurance",False,,False
+532,PSP,"Tech, electronics & gaming hardware",False,,False
+533,Publix,Retail stores & grocery,False,,False
+534,Purex,Household & cleaning,False,,False
+535,Purina,Other,False,,False
+536,Quaker Oats,Packaged food & snacks,True,test,True
+537,Quiznos,Restaurants & fast food,False,,False
+538,Qwest,Telecom & cable,False,,False
+539,Radio Shack,Retail stores & grocery,False,,False
+540,Ragu,Packaged food & snacks,True,train,True
+541,Ralph Lauren,"Fashion, apparel & footwear",True,train,True
+542,Ralphs Grocery,Retail stores & grocery,False,,False
+543,RCA,"Tech, electronics & gaming hardware",False,,False
+544,Red Bull,Beverages – non-alcoholic,True,test,True
+545,Red Lobster,Restaurants & fast food,False,,False
+546,Red Robin,Restaurants & fast food,False,,False
+547,Reebok,"Fashion, apparel & footwear",True,test,True
+548,Regions Bank,"Banking, finance & insurance",False,,False
+549,Revlon,Beauty & personal care,True,train,False
+550,Rite Aid,Retail stores & grocery,False,,False
+551,Road Runner,Telecom & cable,False,,False
+552,Romanos Macaroni Grill,Restaurants & fast food,False,,False
+553,Ross,Retail stores & grocery,False,,False
+554,Royal Caribbean Cruises,Travel & hospitality,False,,False
+555,Ruby Tuesday,Restaurants & fast food,False,,False
+556,Saab,Automotive,False,,True
+557,Safeway,Retail stores & grocery,False,,False
+558,Sam Adams,Beverages – alcoholic,False,,False
+559,Sams Club,Retail stores & grocery,False,,False
+560,Samsung,"Tech, electronics & gaming hardware",False,,False
+561,SanDisk,"Tech, electronics & gaming hardware",False,,False
+562,Sanyo,"Tech, electronics & gaming hardware",False,,False
+563,Sara Lee,Packaged food & snacks,True,train,True
+564,1Scott Tissue,Beauty & personal care,True,train,False
+565,1Scottrade,"Banking, finance & insurance",False,,False
+566,Scrubs,"Entertainment titles (shows, films, games)",False,,False
+567,SEARS,Retail stores & grocery,False,,False
+568,Secret,Beauty & personal care,True,train,False
+569,Sephora,Beauty & personal care,True,train,False
+570,Sex and the City (the movie),"Entertainment titles (shows, films, games)",False,,False
+571,Sharp,"Tech, electronics & gaming hardware",False,,False
+572,Shaw's Supermarket,Retail stores & grocery,False,,False
+573,Sheraton Hotels,Travel & hospitality,False,,False
+574,Shop Rite,Retail stores & grocery,False,,False
+575,Shrek (the movie),"Entertainment titles (shows, films, games)",False,,False
+576,Sidekick,"Tech, electronics & gaming hardware",False,,False
+577,Sierra Mist,Beverages – non-alcoholic,True,train,True
+578,Simpsons,"Entertainment titles (shows, films, games)",False,,False
+579,Sirius,Telecom & cable,False,,False
+580,Slim Fast,Packaged food & snacks,True,test,True
+581,Smallville,"Entertainment titles (shows, films, games)",False,,False
+582,Smirnoff,Beverages – alcoholic,False,,False
+583,Smith Barney,"Banking, finance & insurance",False,,False
+584,Snapple,Beverages – non-alcoholic,True,train,True
+585,Snickers,Packaged food & snacks,True,train,True
+586,So You Think You Can Dance (the movie),"Entertainment titles (shows, films, games)",False,,False
+587,Sobe,Beverages – non-alcoholic,True,test,True
+588,Sonic,Restaurants & fast food,False,,False
+589,Sony,"Tech, electronics & gaming hardware",False,,False
+590,Sony PlayStation,"Tech, electronics & gaming hardware",False,,False
+591,Sopranos,"Entertainment titles (shows, films, games)",False,,False
+592,South Park,"Entertainment titles (shows, films, games)",False,,False
+593,Southwest Airlines,Travel & hospitality,False,,False
+594,Spiderman,"Entertainment titles (shows, films, games)",False,,False
+595,Spirit Airlines,Travel & hospitality,False,,False
+596,Sponge Bob Square Pants,"Entertainment titles (shows, films, games)",False,,False
+597,Sprint,Telecom & cable,False,,False
+598,Sprite,Beverages – non-alcoholic,True,train,True
+599,St. Ives,Beauty & personal care,True,train,False
+600,Staples,Retail stores & grocery,False,,False
+601,Star Trek (the movie),"Entertainment titles (shows, films, games)",False,,False
+602,Starbucks,Restaurants & fast food,False,,False
+603,State Farm,"Banking, finance & insurance",False,,False
+604,Stouffers,Packaged food & snacks,True,test,True
+605,Suave,Beauty & personal care,True,train,False
+606,Subaru,Automotive,False,,True
+607,Subway,Restaurants & fast food,False,,False
+608,Sunkist,Beverages – non-alcoholic,True,train,True
+609,Sunny Delight,Beverages – non-alcoholic,True,train,True
+610,SunTrust,"Banking, finance & insurance",False,,False
+611,Super Mario Brothers (the video game),"Entertainment titles (shows, films, games)",False,,False
+612,Survivor,"Entertainment titles (shows, films, games)",False,,False
+613,Suzuki,Automotive,False,,True
+614,Swansons,Packaged food & snacks,True,test,True
+615,Swiffer,Household & cleaning,False,,False
+616,Taco Bell,Restaurants & fast food,False,,False
+617,Tampax,Beauty & personal care,True,train,False
+618,Target,Retail stores & grocery,False,,False
+619,TD Ameritrade,"Banking, finance & insurance",False,,False
+620,Texas Roadhouse,Restaurants & fast food,False,,False
+621,TGI Fridays,Restaurants & fast food,False,,False
+622,The Dark Knight (the movie),"Entertainment titles (shows, films, games)",False,,False
+623,The Office,"Entertainment titles (shows, films, games)",False,,False
+624,Tide,Household & cleaning,False,,False
+625,Time Warner,Telecom & cable,False,,False
+626,Tivo,"Tech, electronics & gaming hardware",False,,False
+627,TJ Maxx,Retail stores & grocery,False,,False
+628,TMobile,Telecom & cable,False,,False
+629,TNT,Media: TV networks & publishing,False,,False
+630,Tommy Hilfiger,"Fashion, apparel & footwear",True,test,True
+631,Toshiba,"Tech, electronics & gaming hardware",False,,False
+632,Tostitos,Packaged food & snacks,True,train,True
+633,Toyota,Automotive,False,,True
+634,Toyota Scion,Automotive,False,,True
+635,Toys R Us,Retail stores & grocery,False,,False
+636,Tracfone,Telecom & cable,False,,False
+637,Trader Joes,Retail stores & grocery,False,,False
+638,Transformers: Revenge of the Fallen (the movie),"Entertainment titles (shows, films, games)",False,,False
+639,Travelocity,Travel & hospitality,False,,False
+640,Tresemme,Beauty & personal care,True,test,False
+641,Tropicana,Beverages – non-alcoholic,True,train,True
+642,TRowe Price,"Banking, finance & insurance",False,,False
+643,Twilight (the movie),"Entertainment titles (shows, films, games)",False,,False
+644,Two and a Half Men,"Entertainment titles (shows, films, games)",False,,False
+645,Tylenol,Health & pharma,False,,False
+646,Tyson,Packaged food & snacks,True,train,True
+647,Ugly Betty,"Entertainment titles (shows, films, games)",False,,False
+648,Under Armour,"Fashion, apparel & footwear",True,train,True
+649,United Airlines,Travel & hospitality,False,,False
+650,United Health,Health & pharma,False,,False
+651,Universal Studios,Media: TV networks & publishing,False,,False
+652,US Air,Travel & hospitality,False,,False
+653,US Bank,"Banking, finance & insurance",False,,False
+654,US Cellular,Telecom & cable,False,,False
+655,USAA,"Banking, finance & insurance",False,,False
+656,V-8 Juice,Beverages – non-alcoholic,True,train,True
+657,Vanguard,"Banking, finance & insurance",False,,False
+658,Vault Energy Drink,Beverages – non-alcoholic,True,train,True
+659,Velveeta,Packaged food & snacks,True,test,True
+660,Verizon,Telecom & cable,False,,False
+661,Vh1,Media: TV networks & publishing,False,,False
+662,Victorias Secret,"Fashion, apparel & footwear",True,test,True
+663,Virgin Mobile,Telecom & cable,False,,False
+664,VISA,"Banking, finance & insurance",False,,False
+665,Vitamin Water,Beverages – non-alcoholic,True,test,True
+666,Volkswagen,Automotive,False,,True
+667,Volvo,Automotive,False,,True
+668,Vonage,Telecom & cable,False,,False
+669,Vons,Retail stores & grocery,False,,False
+670,Wachovia,"Banking, finance & insurance",False,,False
+671,Walgreens,Retail stores & grocery,False,,False
+672,Wall Street Journal,Media: TV networks & publishing,False,,False
+673,Wall-E (the movie),"Entertainment titles (shows, films, games)",False,,False
+674,Walmart,Retail stores & grocery,False,,False
+675,Wegmans,Retail stores & grocery,False,,False
+676,Weight watchers,Fitness & sports goods,False,,False
+677,Welch,Beverages – non-alcoholic,True,train,True
+678,Wells Fargo,"Banking, finance & insurance",False,,False
+679,Wendys,Restaurants & fast food,False,,False
+680,Wheel of Fortune,"Entertainment titles (shows, films, games)",False,,False
+681,Whirlpool,Home appliances & tools,False,,False
+682,White Castle,Restaurants & fast food,False,,False
+683,Whole Foods,Retail stores & grocery,False,,False
+684,Wii,"Tech, electronics & gaming hardware",False,,False
+685,Wii Fit,"Tech, electronics & gaming hardware",False,,False
+686,Wilson,Fitness & sports goods,False,,False
+687,Windex,Household & cleaning,False,,False
+688,Winn Dixie,Retail stores & grocery,False,,False
+689,WWE,Sports leagues & teams,False,,False
+690,Xbox,"Tech, electronics & gaming hardware",False,,False
+691,Xbox 360,"Tech, electronics & gaming hardware",False,,False
+692,Yahoo,Internet & online services,False,,False
+693,Yamaha,"Tech, electronics & gaming hardware",False,,False
+694,YMCA,Fitness & sports goods,False,,False
+695,Yoplait,Packaged food & snacks,True,train,True
+696,You Tube,Internet & online services,False,,False
+697,Zest,Beauty & personal care,True,train,False
+698,Zune,"Tech, electronics & gaming hardware",False,,False

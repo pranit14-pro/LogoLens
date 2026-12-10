@@ -1,0 +1,874 @@
+[
+ {
+  "persona_id": "SP064",
+  "birth_month": "August",
+  "version": 2,
+  "ratings": {
+   "L13": [
+    5,
+    4,
+    4
+   ],
+   "L14": [
+    5,
+    5,
+    4
+   ],
+   "L15": [
+    5,
+    5,
+    5
+   ],
+   "L16": [
+    6,
+    4,
+    5
+   ],
+   "L17": [
+    7,
+    4,
+    6
+   ],
+   "L18": [
+    5,
+    5,
+    5
+   ],
+   "L19": [
+    5,
+    5,
+    4
+   ],
+   "L20": [
+    6,
+    4,
+    5
+   ],
+   "L21": [
+    4,
+    5,
+    4
+   ],
+   "L22": [
+    6,
+    4,
+    5
+   ],
+   "L23": [
+    5,
+    4,
+    6
+   ],
+   "L24": [
+    5,
+    6,
+    5
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "7UP",
+   "Reebok",
+   "Heinz"
+  ],
+  "reasons": {
+   "L13": "Tree looks calm and nice, simple.",
+   "L14": "Leaves look natural, nice for skincare.",
+   "L15": "Red and fancy, looks like an old chocolate brand.",
+   "L16": "Apple tree is cute, feels like fresh juice.",
+   "L17": "Very familiar and fun, feels refreshing.",
+   "L18": "Sporty, clean, looks good.",
+   "L19": "Simple and classy, bit plain though.",
+   "L20": "Red and friendly, like ketchup should be.",
+   "L21": "Old-style, looks like a bakery abroad.",
+   "L22": "Hearts are sweet, green is bright.",
+   "L23": "Mammoth is bold and cool.",
+   "L24": "Gold lotus looks rich and pretty."
+  }
+ },
+ {
+  "persona_id": "SP065",
+  "birth_month": "April",
+  "version": 2,
+  "ratings": {
+   "L13": [
+    4,
+    4,
+    3
+   ],
+   "L14": [
+    4,
+    5,
+    3
+   ],
+   "L15": [
+    3,
+    4,
+    4
+   ],
+   "L16": [
+    5,
+    3,
+    4
+   ],
+   "L17": [
+    6,
+    3,
+    5
+   ],
+   "L18": [
+    4,
+    4,
+    5
+   ],
+   "L19": [
+    3,
+    5,
+    2
+   ],
+   "L20": [
+    5,
+    3,
+    4
+   ],
+   "L21": [
+    3,
+    5,
+    3
+   ],
+   "L22": [
+    5,
+    3,
+    4
+   ],
+   "L23": [
+    4,
+    4,
+    6
+   ],
+   "L24": [
+    4,
+    6,
+    3
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "7UP",
+   "Reebok",
+   "Heinz"
+  ],
+  "reasons": {
+   "L13": "Calm, earthy, a bit plain for clothes.",
+   "L14": "Botanical, feels like a natural skincare brand.",
+   "L15": "Looks old and formal, like a crest.",
+   "L16": "Homely apple tree, feels like basic juice.",
+   "L17": "Bright and friendly, everyday soda.",
+   "L18": "Clean sporty logo, nothing special.",
+   "L19": "Minimal and elegant but quite cold.",
+   "L20": "Warm red, looks like a regular sauce.",
+   "L21": "Vintage bakery feel, a bit fancy.",
+   "L22": "Hearts are cute, looks cheerful.",
+   "L23": "Bold mammoth, outdoorsy and strong.",
+   "L24": "Gold lotus feels spa-like and premium."
+  }
+ },
+ {
+  "persona_id": "SP067",
+  "birth_month": "April",
+  "version": 2,
+  "ratings": {
+   "L13": [
+    4,
+    4,
+    4
+   ],
+   "L14": [
+    5,
+    5,
+    5
+   ],
+   "L15": [
+    4,
+    4,
+    4
+   ],
+   "L16": [
+    5,
+    5,
+    5
+   ],
+   "L17": [
+    6,
+    6,
+    6
+   ],
+   "L18": [
+    5,
+    5,
+    5
+   ],
+   "L19": [
+    5,
+    5,
+    5
+   ],
+   "L20": [
+    5,
+    5,
+    5
+   ],
+   "L21": [
+    4,
+    4,
+    4
+   ],
+   "L22": [
+    4,
+    4,
+    4
+   ],
+   "L23": [
+    5,
+    5,
+    5
+   ],
+   "L24": [
+    6,
+    6,
+    6
+   ]
+  },
+  "attention_row": 5,
+  "brands_known": [
+   "7UP",
+   "Reebok",
+   "Heinz",
+   "CoverGirl"
+  ],
+  "reasons": {
+   "L13": "rushed",
+   "L14": "ok",
+   "L15": "rushed",
+   "L16": "fine",
+   "L17": "know it",
+   "L18": "rushed",
+   "L19": "ok",
+   "L20": "rushed",
+   "L21": "ok",
+   "L22": "rushed",
+   "L23": "fine",
+   "L24": "pretty"
+  }
+ },
+ {
+  "persona_id": "SP068",
+  "birth_month": "August",
+  "version": 2,
+  "ratings": {
+   "L13": [
+    5,
+    5,
+    4
+   ],
+   "L14": [
+    5,
+    6,
+    4
+   ],
+   "L15": [
+    5,
+    6,
+    5
+   ],
+   "L16": [
+    6,
+    4,
+    5
+   ],
+   "L17": [
+    6,
+    4,
+    6
+   ],
+   "L18": [
+    5,
+    5,
+    5
+   ],
+   "L19": [
+    4,
+    6,
+    4
+   ],
+   "L20": [
+    6,
+    4,
+    5
+   ],
+   "L21": [
+    5,
+    6,
+    4
+   ],
+   "L22": [
+    6,
+    4,
+    5
+   ],
+   "L23": [
+    5,
+    5,
+    6
+   ],
+   "L24": [
+    5,
+    7,
+    5
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "7UP",
+   "Reebok",
+   "Heinz"
+  ],
+  "reasons": {
+   "L13": "Tree feels natural and sophisticated, I like it.",
+   "L14": "Organic Nordic look, feels like quality skincare.",
+   "L15": "Heritage crest with 1911, looks established and classy.",
+   "L16": "Orchard tree feels natural, bit old-fashioned.",
+   "L17": "Fun and lively, but a mass brand.",
+   "L18": "Smart sporty logo, decent.",
+   "L19": "Serif one looks like a fashion magazine, classy.",
+   "L20": "Warm and familiar, everyday ketchup feel.",
+   "L21": "Old-world European bakery, feels premium.",
+   "L22": "Hearts are warm, cheerful feel.",
+   "L23": "Strong mammoth, rugged and bold.",
+   "L24": "Gold lotus is luxurious, very premium."
+  }
+ },
+ {
+  "persona_id": "SP069",
+  "birth_month": "December",
+  "version": 2,
+  "ratings": {
+   "L13": [
+    3,
+    4,
+    2
+   ],
+   "L14": [
+    4,
+    5,
+    2
+   ],
+   "L15": [
+    2,
+    6,
+    4
+   ],
+   "L16": [
+    6,
+    2,
+    5
+   ],
+   "L17": [
+    7,
+    2,
+    7
+   ],
+   "L18": [
+    4,
+    4,
+    6
+   ],
+   "L19": [
+    2,
+    7,
+    1
+   ],
+   "L20": [
+    7,
+    2,
+    6
+   ],
+   "L21": [
+    2,
+    5,
+    1
+   ],
+   "L22": [
+    6,
+    1,
+    5
+   ],
+   "L23": [
+    3,
+    4,
+    7
+   ],
+   "L24": [
+    4,
+    7,
+    3
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "7UP",
+   "Reebok",
+   "Heinz",
+   "CoverGirl"
+  ],
+  "reasons": {
+   "L13": "Dull green, boring.",
+   "L14": "Black-white plants, okay but no energy.",
+   "L15": "Looks royal and old, very formal.",
+   "L16": "Juicy apples, homely, but cheap-looking.",
+   "L17": "Fun, bright, full energy!",
+   "L18": "Sporty triangle, strong.",
+   "L19": "Super classy and minimal, but cold.",
+   "L20": "Red and friendly, total ketchup vibe.",
+   "L21": "Too old-fashioned, black and white, sleepy.",
+   "L22": "Cute hearts but looks cheap.",
+   "L23": "Mammoth is fierce and bold!",
+   "L24": "Gold lotus, very luxurious."
+  }
+ },
+ {
+  "persona_id": "SP073",
+  "birth_month": "February",
+  "version": 2,
+  "ratings": {
+   "L13": [
+    4,
+    3,
+    2
+   ],
+   "L14": [
+    4,
+    4,
+    3
+   ],
+   "L15": [
+    3,
+    4,
+    4
+   ],
+   "L16": [
+    5,
+    3,
+    4
+   ],
+   "L17": [
+    6,
+    3,
+    6
+   ],
+   "L18": [
+    4,
+    4,
+    5
+   ],
+   "L19": [
+    3,
+    5,
+    2
+   ],
+   "L20": [
+    6,
+    3,
+    5
+   ],
+   "L21": [
+    4,
+    5,
+    3
+   ],
+   "L22": [
+    5,
+    3,
+    4
+   ],
+   "L23": [
+    5,
+    3,
+    6
+   ],
+   "L24": [
+    4,
+    6,
+    3
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "7UP",
+   "Reebok",
+   "Heinz",
+   "CoverGirl"
+  ],
+  "reasons": {
+   "L13": "Plain tree, too serious for me.",
+   "L14": "Cute leaves but black and white is dull.",
+   "L15": "Looks like a fancy old crest.",
+   "L16": "Apples are sweet, a bit old cartoon.",
+   "L17": "Bright, playful, love the red dot.",
+   "L18": "Sporty, triangle looks sharp.",
+   "L19": "Elegant but boring, needs colour.",
+   "L20": "Fun bubbly letters, very ketchup.",
+   "L21": "Vintage bakery vibes, kinda cute.",
+   "L22": "Three hearts are cute.",
+   "L23": "Mammoth is fun and bold, meme-worthy.",
+   "L24": "Gold looks expensive, a bit calm."
+  }
+ },
+ {
+  "persona_id": "SP074",
+  "birth_month": "August",
+  "version": 2,
+  "ratings": {
+   "L13": [
+    4,
+    4,
+    3
+   ],
+   "L14": [
+    4,
+    5,
+    3
+   ],
+   "L15": [
+    3,
+    5,
+    4
+   ],
+   "L16": [
+    5,
+    3,
+    4
+   ],
+   "L17": [
+    6,
+    3,
+    5
+   ],
+   "L18": [
+    4,
+    4,
+    5
+   ],
+   "L19": [
+    3,
+    5,
+    3
+   ],
+   "L20": [
+    5,
+    3,
+    4
+   ],
+   "L21": [
+    3,
+    6,
+    3
+   ],
+   "L22": [
+    5,
+    3,
+    4
+   ],
+   "L23": [
+    4,
+    4,
+    5
+   ],
+   "L24": [
+    4,
+    6,
+    3
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "7UP",
+   "Reebok",
+   "Heinz"
+  ],
+  "reasons": {
+   "L13": "Simple, earthy, feels calm.",
+   "L14": "Natural plants, organic skincare feel.",
+   "L15": "Looks like an old European chocolatier.",
+   "L16": "Fresh orchard, feels homely.",
+   "L17": "Bright and cheerful, canteen drink.",
+   "L18": "Clean and sporty.",
+   "L19": "Elegant font, a bit cold.",
+   "L20": "Friendly red, seen it in hotel kitchens.",
+   "L21": "Like a fancy patisserie, classy.",
+   "L22": "Hearts are sweet, green feels fresh.",
+   "L23": "Strong animal, outdoorsy.",
+   "L24": "Gold lotus like a spa, premium."
+  }
+ },
+ {
+  "persona_id": "SP076",
+  "birth_month": "April",
+  "version": 2,
+  "ratings": {
+   "L13": [
+    2,
+    2,
+    1
+   ],
+   "L14": [
+    4,
+    4,
+    2
+   ],
+   "L15": [
+    5,
+    7,
+    5
+   ],
+   "L16": [
+    6,
+    4,
+    4
+   ],
+   "L17": [
+    7,
+    1,
+    6
+   ],
+   "L18": [
+    3,
+    3,
+    5
+   ],
+   "L19": [
+    1,
+    5,
+    1
+   ],
+   "L20": [
+    6,
+    4,
+    5
+   ],
+   "L21": [
+    5,
+    7,
+    3
+   ],
+   "L22": [
+    6,
+    3,
+    4
+   ],
+   "L23": [
+    2,
+    3,
+    7
+   ],
+   "L24": [
+    3,
+    6,
+    3
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "7UP",
+   "Reebok"
+  ],
+  "reasons": {
+   "L13": "Too plain, no character.",
+   "L14": "Leafy but looks unfinished.",
+   "L15": "Royal crest, 1911, proper heritage. Superb.",
+   "L16": "Classic painted tree, old-school charm.",
+   "L17": "Peppy but very ordinary.",
+   "L18": "Modern and sharp, no heritage.",
+   "L19": "Too bare, just text.",
+   "L20": "Classic script, nice old feel.",
+   "L21": "Depuis 1829, real heritage, classy.",
+   "L22": "Old script with hearts, warm.",
+   "L23": "Bold mammoth, very aggressive.",
+   "L24": "Gold lotus is rich but generic."
+  }
+ },
+ {
+  "persona_id": "SP077",
+  "birth_month": "December",
+  "version": 2,
+  "ratings": {
+   "L13": [
+    6,
+    5,
+    4
+   ],
+   "L14": [
+    6,
+    5,
+    5
+   ],
+   "L15": [
+    4,
+    5,
+    5
+   ],
+   "L16": [
+    7,
+    4,
+    5
+   ],
+   "L17": [
+    7,
+    4,
+    6
+   ],
+   "L18": [
+    5,
+    5,
+    5
+   ],
+   "L19": [
+    4,
+    5,
+    3
+   ],
+   "L20": [
+    6,
+    4,
+    6
+   ],
+   "L21": [
+    4,
+    5,
+    4
+   ],
+   "L22": [
+    6,
+    4,
+    6
+   ],
+   "L23": [
+    6,
+    4,
+    7
+   ],
+   "L24": [
+    5,
+    6,
+    4
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "7UP",
+   "Reebok",
+   "Heinz"
+  ],
+  "reasons": {
+   "L13": "Love the tree, feels green and nice.",
+   "L14": "Plants arching around the name, so pretty.",
+   "L15": "Bright red, festive and old-school.",
+   "L16": "Apple tree is adorable, fresh juice vibes.",
+   "L17": "Fun and bubbly, love it.",
+   "L18": "Sporty and neat.",
+   "L19": "Classy but kinda plain.",
+   "L20": "Big red swirly letters, fun!",
+   "L21": "Cute windmill, vintage cafe vibe.",
+   "L22": "Hearts! Cheerful and cute.",
+   "L23": "Mammoth is so cool, meme material.",
+   "L24": "Gold lotus is pretty, feels premium."
+  }
+ },
+ {
+  "persona_id": "SP078",
+  "birth_month": "August",
+  "version": 2,
+  "ratings": {
+   "L13": [
+    4,
+    4,
+    3
+   ],
+   "L14": [
+    4,
+    4,
+    3
+   ],
+   "L15": [
+    3,
+    4,
+    4
+   ],
+   "L16": [
+    5,
+    3,
+    4
+   ],
+   "L17": [
+    6,
+    3,
+    6
+   ],
+   "L18": [
+    5,
+    4,
+    5
+   ],
+   "L19": [
+    3,
+    4,
+    2
+   ],
+   "L20": [
+    5,
+    3,
+    5
+   ],
+   "L21": [
+    3,
+    5,
+    3
+   ],
+   "L22": [
+    5,
+    3,
+    4
+   ],
+   "L23": [
+    5,
+    4,
+    6
+   ],
+   "L24": [
+    3,
+    6,
+    3
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "7UP",
+   "Reebok",
+   "Heinz"
+  ],
+  "reasons": {
+   "L13": "Simple tree, fine, nothing flashy.",
+   "L14": "Leaves are nice, looks a bit pricey.",
+   "L15": "Too ornate, feels like it's showing off.",
+   "L16": "Honest orchard look, basic juice.",
+   "L17": "Fun, bold, proper soda energy.",
+   "L18": "Sporty, good for running gear.",
+   "L19": "Just a name, nothing to it.",
+   "L20": "Bold red, no-nonsense ketchup.",
+   "L21": "Fancy vintage stuff, feels overpriced.",
+   "L22": "Hearts are cute, simple.",
+   "L23": "Mammoth looks tough, perfect for trekking.",
+   "L24": "Gold lotus screams overpriced spa."
+  }
+ }
+]

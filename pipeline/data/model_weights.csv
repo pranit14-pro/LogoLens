@@ -1,0 +1,57 @@
+industry,parameter,attribute,expected_sign,weight_per_sd,sign_matches
+Beauty & personal care,approachability,roundness,1,0.08503365506092796,True
+Beauty & personal care,approachability,descriptiveness,1,0.17430056963679627,True
+Beauty & personal care,approachability,lightness,1,0.45220232784718606,True
+Beauty & personal care,approachability,(intercept),0,4.0,True
+Beauty & personal care,premiumness,roundness,-1,-0.41871745444388386,True
+Beauty & personal care,premiumness,lightness,-1,-0.3992156329413408,True
+Beauty & personal care,premiumness,vividness,-1,-0.46908063061723243,True
+Beauty & personal care,premiumness,n_colours,-1,-0.11489982846257464,True
+Beauty & personal care,premiumness,complexity,-1,-0.338266731300207,True
+Beauty & personal care,premiumness,(intercept),0,3.0526315789473686,True
+Beauty & personal care,excitement,symmetry,-1,0.04489151510917718,False
+Beauty & personal care,excitement,vividness,1,0.042551190263184456,True
+Beauty & personal care,excitement,warm_hue,1,0.01666349678388232,True
+Beauty & personal care,excitement,(intercept),0,3.1315789473684212,True
+Beverages – non-alcoholic,approachability,roundness,1,0.3060663268385173,True
+Beverages – non-alcoholic,approachability,descriptiveness,1,0.344471750650704,True
+Beverages – non-alcoholic,approachability,lightness,1,0.3237126740928216,True
+Beverages – non-alcoholic,approachability,(intercept),0,5.064516129032258,True
+Beverages – non-alcoholic,premiumness,roundness,-1,-0.1184492831617642,True
+Beverages – non-alcoholic,premiumness,lightness,-1,-0.12285736280558329,True
+Beverages – non-alcoholic,premiumness,vividness,-1,-0.1304068613673133,True
+Beverages – non-alcoholic,premiumness,n_colours,-1,-0.06875564397291184,True
+Beverages – non-alcoholic,premiumness,complexity,-1,-0.09010349155962227,True
+Beverages – non-alcoholic,premiumness,(intercept),0,3.064516129032258,True
+Beverages – non-alcoholic,excitement,symmetry,-1,-0.1893158545901031,True
+Beverages – non-alcoholic,excitement,vividness,1,-0.021569087186483614,False
+Beverages – non-alcoholic,excitement,warm_hue,1,0.16343077440312276,True
+Beverages – non-alcoholic,excitement,(intercept),0,4.548387096774194,True
+"Fashion, apparel & footwear",approachability,roundness,1,0.1636391967860982,True
+"Fashion, apparel & footwear",approachability,descriptiveness,1,0.19691866305383093,True
+"Fashion, apparel & footwear",approachability,lightness,1,0.5746012403372607,True
+"Fashion, apparel & footwear",approachability,(intercept),0,4.1,True
+"Fashion, apparel & footwear",premiumness,roundness,-1,-0.1764238863433562,True
+"Fashion, apparel & footwear",premiumness,lightness,-1,-0.3587255749301206,True
+"Fashion, apparel & footwear",premiumness,vividness,-1,-0.468861385100018,True
+"Fashion, apparel & footwear",premiumness,n_colours,-1,0.1459030235898649,False
+"Fashion, apparel & footwear",premiumness,complexity,-1,-0.4395609020708456,True
+"Fashion, apparel & footwear",premiumness,(intercept),0,4.366666666666666,True
+"Fashion, apparel & footwear",excitement,symmetry,-1,0.027892124066624023,False
+"Fashion, apparel & footwear",excitement,vividness,1,0.03946127907081034,True
+"Fashion, apparel & footwear",excitement,warm_hue,1,0.07422668434420152,True
+"Fashion, apparel & footwear",excitement,(intercept),0,3.8333333333333335,True
+Packaged food & snacks,approachability,roundness,1,0.308871439312642,True
+Packaged food & snacks,approachability,descriptiveness,1,0.23962303416981315,True
+Packaged food & snacks,approachability,lightness,1,0.18123621585221517,True
+Packaged food & snacks,approachability,(intercept),0,5.457142857142857,True
+Packaged food & snacks,premiumness,roundness,-1,-0.27800027968987945,True
+Packaged food & snacks,premiumness,lightness,-1,-0.15928244536888972,True
+Packaged food & snacks,premiumness,vividness,-1,-0.1438534032046889,True
+Packaged food & snacks,premiumness,n_colours,-1,-0.09577362294723388,True
+Packaged food & snacks,premiumness,complexity,-1,0.023705813987141295,False
+Packaged food & snacks,premiumness,(intercept),0,3.0,True
+Packaged food & snacks,excitement,symmetry,-1,0.008515503644172771,False
+Packaged food & snacks,excitement,vividness,1,0.1994931566408893,True
+Packaged food & snacks,excitement,warm_hue,1,0.2657660900344281,True
+Packaged food & snacks,excitement,(intercept),0,3.2857142857142856,True

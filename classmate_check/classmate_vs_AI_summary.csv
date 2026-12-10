@@ -1,0 +1,4 @@
+parameter,r_AI_vs_classmate_mean,spearman,mean_pairwise_r_between_classmates,reliability_of_mean,mean_diff_AI_minus_class,verdict
+approachability,0.74,0.74,0.27,0.79,-0.13,sound (r>=0.6)
+premiumness,0.8,0.81,0.25,0.77,-0.97,sound (r>=0.6)
+excitement,0.69,0.64,0.29,0.81,-0.35,sound (r>=0.6)

@@ -1,0 +1,132 @@
+n resp 29 attention fails [0, 12, 14] very flat responders []
+knew rates: {'7UP': 1.0, 'Coca-Cola Zero': 1.0, 'Colgate': 1.0, 'Reebok': 1.0, 'Quaker Oats': 1.0, 'Heinz': 0.93, 'CoverGirl': 0.29, 'PayLess': 0.2, 'hummel': 0.2, 'Fructal': 0.14}
+
+===== main (attention fails excluded) n resp 26
+
+-- Approachable (pre-specified drivers + industry + knew), vc logo=0.46 resp=0.02
+                    beta     se      p  importance_%
+roundness_z       -0.007  0.116  0.952           2.0
+descriptiveness_z  0.121  0.094  0.198          31.0
+lightness_z        0.268  0.092  0.004          68.0
+knew               1.037  0.210  0.000           NaN
+
+-- Premium (pre-specified drivers + industry + knew), vc logo=0.62 resp=0.67
+               beta     se      p  importance_%
+roundness_z  -0.131  0.324  0.686          11.0
+lightness_z   0.083  0.369  0.822           7.0
+vividness_z  -0.655  0.418  0.117          55.0
+n_colours_z  -0.300  0.234  0.200          25.0
+complexity_z  0.017  0.233  0.943           1.0
+knew          0.326  0.340  0.337           NaN
+
+-- Exciting (pre-specified drivers + industry + knew), vc logo=0.65 resp=0.39
+              beta     se      p  importance_%
+symmetry_z   0.228  0.175  0.192          19.0
+vividness_z -0.506  0.319  0.112          43.0
+warm_hue_z   0.441  0.299  0.140          38.0
+knew         0.285  0.294  0.333           NaN
+
+===== all 29 n resp 29
+
+-- Approachable (pre-specified drivers + industry + knew), vc logo=0.46 resp=0.04
+                    beta     se      p  importance_%
+roundness_z       -0.036  0.117  0.756          10.0
+descriptiveness_z  0.070  0.096  0.462          19.0
+lightness_z        0.262  0.092  0.005          71.0
+knew               0.935  0.205  0.000           NaN
+
+-- Premium (pre-specified drivers + industry + knew), vc logo=0.71 resp=0.56
+               beta     se      p  importance_%
+roundness_z  -0.120  0.299  0.687          13.0
+lightness_z   0.019  0.337  0.956           2.0
+vividness_z  -0.555  0.382  0.146          59.0
+n_colours_z  -0.231  0.216  0.285          25.0
+complexity_z -0.017  0.214  0.937           2.0
+knew          0.200  0.302  0.509           NaN
+
+-- Exciting (pre-specified drivers + industry + knew), vc logo=0.70 resp=0.37
+              beta     se      p  importance_%
+symmetry_z   0.208  0.166  0.211          20.0
+vividness_z -0.466  0.305  0.126          44.0
+warm_hue_z   0.390  0.287  0.175          37.0
+knew         0.296  0.262  0.259           NaN
+
+===== bivariate r (logo level, n=24, respondent-centred means) =====
+                   Approachable         Premium        Exciting
+roundness        +0.38 (p=0.06)  -0.26 (p=0.23)  -0.08 (p=0.69)
+symmetry         -0.11 (p=0.62)  +0.01 (p=0.94)  +0.19 (p=0.38)
+complexity       -0.25 (p=0.23)  +0.11 (p=0.61)  +0.04 (p=0.87)
+lightness        +0.27 (p=0.19)  -0.22 (p=0.30)  -0.11 (p=0.60)
+vividness        +0.58 (p=0.00)  -0.43 (p=0.04)  -0.00 (p=1.00)
+n_colours        +0.09 (p=0.66)  -0.13 (p=0.55)  +0.15 (p=0.48)
+warm_hue         +0.45 (p=0.03)  -0.32 (p=0.12)  +0.11 (p=0.61)
+descriptiveness  +0.03 (p=0.90)  -0.20 (p=0.35)  +0.06 (p=0.80)
+
+===== exploratory logo-level OLS, all 8 attributes (z), no industry, n=24 =====
+Approachable R2=0.57 adjR2=0.34
+   roundness  symmetry  complexity  lightness  vividness  n_colours  warm_hue  descriptiveness
+b       0.16     -0.07       -0.17      -0.21       0.65       0.15     -0.18             0.15
+p       0.42      0.61        0.35       0.30       0.01       0.37      0.31             0.44
+Premium R2=0.38 adjR2=0.05
+   roundness  symmetry  complexity  lightness  vividness  n_colours  warm_hue  descriptiveness
+b      -0.26     -0.02        0.12       0.32      -0.92      -0.18      0.30            -0.39
+p       0.48      0.95        0.70       0.63       0.38       0.65      0.74             0.39
+Exciting R2=0.19 adjR2=-0.24
+   roundness  symmetry  complexity  lightness  vividness  n_colours  warm_hue  descriptiveness
+b      -0.12      0.20       -0.05      -0.31      -0.06       0.05      0.38             0.05
+p       0.70      0.47        0.86       0.41       0.90       0.83      0.23             0.85
+
+===== logo-level R2 of pre-specified drivers (+industry) =====
+Approachable drivers R2=0.23 | industry only R2=0.09 | drivers+industry R2=0.32
+Premium drivers R2=0.27 | industry only R2=0.27 | drivers+industry R2=0.55
+Exciting drivers R2=0.10 | industry only R2=0.10 | drivers+industry R2=0.22
+
+===== logo means (raw, excl fails) =====
+      Approachable  Exciting  Premium            brand                     industry source
+code                                                                                      
+L12           5.23      5.15     5.85    rodd and gunn  fashion, apparel & footwear    new
+L01           3.54      4.62     5.69  Natura siberica       beauty & personal care    new
+L11           4.77      4.46     5.69       omorovicza       beauty & personal care    new
+L24           4.31      4.31     5.62          magrada       beauty & personal care    new
+L19           3.38      4.38     5.46        CoverGirl       beauty & personal care    old
+L21           3.38      4.62     5.31    Maison Dandoy       packaged food & snacks    new
+L04           3.92      4.08     5.23           Amedei       packaged food & snacks    new
+L06           5.15      5.00     5.00   Coca-Cola Zero      non-alcoholic beverages    old
+L07           5.15      3.69     4.38      Quaker Oats       packaged food & snacks    old
+L18           4.69      3.54     4.38           Reebok  fashion, apparel & footwear    old
+L13           4.08      2.38     4.38            Faguo  fashion, apparel & footwear    new
+L20           5.15      4.77     4.23            Heinz       packaged food & snacks    old
+L09           4.31      4.85     4.15           kofola      non-alcoholic beverages    new
+L23           4.00      4.85     4.08           mammut  fashion, apparel & footwear    new
+L14           3.69      3.54     3.92         urtekram       beauty & personal care    new
+L03           4.23      4.38     3.92          Lurisia      non-alcoholic beverages    new
+L15           4.38      4.46     3.85             kras       packaged food & snacks    new
+L02           4.31      3.92     3.69           hummel  fashion, apparel & footwear    new
+L08           5.46      3.23     3.62          Colgate       beauty & personal care    old
+L17           5.62      4.77     3.08              7UP      non-alcoholic beverages    old
+L10           5.08      4.54     3.00           Taffel       packaged food & snacks    new
+L22           3.92      3.15     2.69         Radenska      non-alcoholic beverages    new
+L05           4.62      3.31     2.62          PayLess  fashion, apparel & footwear    old
+L16           5.00      4.00     2.08          Fructal      non-alcoholic beverages    new
+
+industry means:
+                             Approachable  Exciting  Premium
+industry                                                    
+beauty & personal care               4.19      4.09     5.00
+fashion, apparel & footwear          4.49      3.86     4.17
+non-alcoholic beverages              4.71      4.36     3.49
+packaged food & snacks               4.51      4.36     4.33
+
+new vs old:
+        Approachable  Exciting  Premium
+source                                 
+new             4.26      4.21     4.32
+old             4.90      4.09     4.10
+
+split-half SB reliability A/P/E: [0.65 0.87 0.71]
+param corr across logos:
+param         Approachable  Exciting  Premium
+param                                        
+Approachable          1.00      0.12    -0.31
+Exciting              0.12      1.00     0.38
+Premium              -0.31      0.38     1.00

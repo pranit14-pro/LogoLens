@@ -1,0 +1,1064 @@
+{
+ "version": "1.1",
+ "source": "IIMA Project Course - Assessing Positioning Signals in Brand Logos (final, Dec 2026)",
+ "scaling": {
+  "roundness": {
+   "raw": "1 - corner_share",
+   "p5": 0.207305,
+   "p95": 0.562999
+  },
+  "symmetry": {
+   "raw": "symmetry_raw",
+   "p5": 0.406853,
+   "p95": 0.923285
+  },
+  "complexity": {
+   "raw": "mean of z(jpeg_bpp) and z(log_parts)",
+   "jpeg_bpp_mean": 1.154316,
+   "jpeg_bpp_sd": 0.487727,
+   "log_parts_mean": 2.180601,
+   "log_parts_sd": 0.680601,
+   "p5": -1.203258,
+   "p95": 1.313382
+  }
+ },
+ "drivers": {
+  "approachability": {
+   "roundness": 1,
+   "descriptiveness": 1,
+   "lightness": 1
+  },
+  "premiumness": {
+   "roundness": -1,
+   "lightness": -1,
+   "vividness": -1,
+   "n_colours": -1,
+   "complexity": -1
+  },
+  "excitement": {
+   "symmetry": -1,
+   "vividness": 1,
+   "warm_hue": 1
+  }
+ },
+ "industries": {
+  "Beauty & personal care": {
+   "n_train": 38,
+   "n_test": 17,
+   "params": {
+    "approachability": {
+     "train_mean": {
+      "roundness": 4.331483,
+      "descriptiveness": 1.815789,
+      "lightness": 28.466803
+     },
+     "train_sd": {
+      "roundness": 1.495223,
+      "descriptiveness": 1.061749,
+      "lightness": 21.399389
+     },
+     "model_A_calibration": {
+      "intercept": 4.0,
+      "slope": 0.823184,
+      "note": "score_1to7 = clip(intercept + slope*baseline, 1, 7)"
+     },
+     "model_A_baseline_percentiles_in_industry": [
+      -1.426577,
+      -1.093622,
+      -0.808336,
+      -0.170106,
+      0.566285,
+      0.843269,
+      1.226708
+     ],
+     "model_B": {
+      "intercept": 4.0,
+      "weights_per_sd": {
+       "roundness": 0.085034,
+       "descriptiveness": 0.174301,
+       "lightness": 0.452202
+      },
+      "alpha": 10.0
+     },
+     "fit": {
+      "r_baseline_A": 0.530194,
+      "loo_r_model_B": 0.458161
+     }
+    },
+    "premiumness": {
+     "train_mean": {
+      "roundness": 4.331483,
+      "lightness": 28.466803,
+      "vividness": 31.74321,
+      "n_colours": 2.842105,
+      "complexity": 3.26088
+     },
+     "train_sd": {
+      "roundness": 1.495223,
+      "lightness": 21.399389,
+      "vividness": 28.597011,
+      "n_colours": 1.241758,
+      "complexity": 1.484136
+     },
+     "model_A_calibration": {
+      "intercept": 3.052632,
+      "slope": 2.254622,
+      "note": "score_1to7 = clip(intercept + slope*baseline, 1, 7)"
+     },
+     "model_A_baseline_percentiles_in_industry": [
+      -1.127091,
+      -0.670284,
+      -0.323765,
+      0.039998,
+      0.566105,
+      0.696719,
+      0.933869
+     ],
+     "model_B": {
+      "intercept": 3.052632,
+      "weights_per_sd": {
+       "roundness": -0.418717,
+       "lightness": -0.399216,
+       "vividness": -0.469081,
+       "n_colours": -0.1149,
+       "complexity": -0.338267
+      },
+      "alpha": 10.0
+     },
+     "fit": {
+      "r_baseline_A": 0.645922,
+      "loo_r_model_B": 0.519002
+     }
+    },
+    "excitement": {
+     "train_mean": {
+      "symmetry": 3.261875,
+      "vividness": 31.74321,
+      "warm_hue": 0.088093
+     },
+     "train_sd": {
+      "symmetry": 1.433859,
+      "vividness": 28.597011,
+      "warm_hue": 0.249623
+     },
+     "model_A_calibration": {
+      "intercept": 3.131579,
+      "slope": 0.066122,
+      "note": "score_1to7 = clip(intercept + slope*baseline, 1, 7)"
+     },
+     "model_A_baseline_percentiles_in_industry": [
+      -1.326821,
+      -0.876803,
+      -0.494095,
+      -0.170341,
+      0.232095,
+      0.702823,
+      2.025428
+     ],
+     "model_B": {
+      "intercept": 3.131579,
+      "weights_per_sd": {
+       "symmetry": 0.044892,
+       "vividness": 0.042551,
+       "warm_hue": 0.016663
+      },
+      "alpha": 100.0
+     },
+     "fit": {
+      "r_baseline_A": 0.034051,
+      "loo_r_model_B": -0.541846
+     }
+    }
+   },
+   "attribute_percentiles": {
+    "roundness": [
+     1.775221,
+     2.604689,
+     4.017302,
+     5.436365,
+     6.015769
+    ],
+    "lightness": [
+     1.083361,
+     6.448363,
+     22.807753,
+     39.646176,
+     54.050322
+    ],
+    "vividness": [
+     0.00014,
+     0.431248,
+     37.449447,
+     51.769798,
+     74.334385
+    ],
+    "n_colours": [
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     4.0
+    ],
+    "complexity": [
+     1.422126,
+     2.062545,
+     3.641324,
+     4.565948,
+     5.341295
+    ],
+    "symmetry": [
+     1.788932,
+     2.086409,
+     3.100146,
+     5.025193,
+     6.072798
+    ],
+    "warm_hue": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.438347
+    ],
+    "descriptiveness": [
+     1.0,
+     1.0,
+     1.0,
+     2.0,
+     3.0
+    ],
+    "dominance": [
+     0.527907,
+     0.662297,
+     0.811,
+     0.889254,
+     0.943636
+    ],
+    "contrast": [
+     3.893891,
+     6.547028,
+     12.006524,
+     18.37754,
+     20.508165
+    ]
+   }
+  },
+  "Beverages – non-alcoholic": {
+   "n_train": 31,
+   "n_test": 14,
+   "params": {
+    "approachability": {
+     "train_mean": {
+      "roundness": 4.057571,
+      "descriptiveness": 2.967742,
+      "lightness": 37.732208
+     },
+     "train_sd": {
+      "roundness": 1.535365,
+      "descriptiveness": 1.663007,
+      "lightness": 22.178057
+     },
+     "model_A_calibration": {
+      "intercept": 5.064516,
+      "slope": 1.219773,
+      "note": "score_1to7 = clip(intercept + slope*baseline, 1, 7)"
+     },
+     "model_A_baseline_percentiles_in_industry": [
+      -1.367317,
+      -0.67745,
+      -0.31227,
+      0.104161,
+      0.37443,
+      0.666412,
+      1.556686
+     ],
+     "model_B": {
+      "intercept": 5.064516,
+      "weights_per_sd": {
+       "roundness": 0.306066,
+       "descriptiveness": 0.344472,
+       "lightness": 0.323713
+      },
+      "alpha": 10.0
+     },
+     "fit": {
+      "r_baseline_A": 0.602541,
+      "loo_r_model_B": 0.42989
+     }
+    },
+    "premiumness": {
+     "train_mean": {
+      "roundness": 4.057571,
+      "lightness": 37.732208,
+      "vividness": 44.142845,
+      "n_colours": 3.129032,
+      "complexity": 3.851628
+     },
+     "train_sd": {
+      "roundness": 1.535365,
+      "lightness": 22.178057,
+      "vividness": 28.372431,
+      "n_colours": 1.477429,
+      "complexity": 1.476409
+     },
+     "model_A_calibration": {
+      "intercept": 3.064516,
+      "slope": 0.933415,
+      "note": "score_1to7 = clip(intercept + slope*baseline, 1, 7)"
+     },
+     "model_A_baseline_percentiles_in_industry": [
+      -1.074428,
+      -0.631244,
+      -0.391243,
+      0.001288,
+      0.279707,
+      0.753754,
+      1.040586
+     ],
+     "model_B": {
+      "intercept": 3.064516,
+      "weights_per_sd": {
+       "roundness": -0.118449,
+       "lightness": -0.122857,
+       "vividness": -0.130407,
+       "n_colours": -0.068756,
+       "complexity": -0.090103
+      },
+      "alpha": 30.0
+     },
+     "fit": {
+      "r_baseline_A": 0.495383,
+      "loo_r_model_B": 0.205606
+     }
+    },
+    "excitement": {
+     "train_mean": {
+      "symmetry": 3.379602,
+      "vividness": 44.142845,
+      "warm_hue": 0.229346
+     },
+     "train_sd": {
+      "symmetry": 1.837248,
+      "vividness": 28.372431,
+      "warm_hue": 0.399382
+     },
+     "model_A_calibration": {
+      "intercept": 4.548387,
+      "slope": 0.536043,
+      "note": "score_1to7 = clip(intercept + slope*baseline, 1, 7)"
+     },
+     "model_A_baseline_percentiles_in_industry": [
+      -1.045931,
+      -0.764054,
+      -0.529314,
+      0.007013,
+      0.446727,
+      1.04496,
+      1.539066
+     ],
+     "model_B": {
+      "intercept": 4.548387,
+      "weights_per_sd": {
+       "symmetry": -0.189316,
+       "vividness": -0.021569,
+       "warm_hue": 0.163431
+      },
+      "alpha": 30.0
+     },
+     "fit": {
+      "r_baseline_A": 0.257663,
+      "loo_r_model_B": -0.063404
+     }
+    }
+   },
+   "attribute_percentiles": {
+    "roundness": [
+     2.159331,
+     2.994779,
+     4.338387,
+     5.419848,
+     6.264128
+    ],
+    "lightness": [
+     9.679485,
+     21.848106,
+     37.033474,
+     48.247947,
+     64.398022
+    ],
+    "vividness": [
+     1.139223,
+     22.919518,
+     45.484337,
+     60.914574,
+     83.110381
+    ],
+    "n_colours": [
+     1.4,
+     2.0,
+     3.0,
+     4.0,
+     5.0
+    ],
+    "complexity": [
+     2.045692,
+     3.212826,
+     3.856095,
+     4.505063,
+     5.577564
+    ],
+    "symmetry": [
+     1.007696,
+     2.050426,
+     3.219152,
+     5.019794,
+     6.123032
+    ],
+    "warm_hue": [
+     0.0,
+     0.0,
+     0.0,
+     0.856943,
+     0.956296
+    ],
+    "descriptiveness": [
+     1.0,
+     2.0,
+     2.0,
+     4.0,
+     5.0
+    ],
+    "dominance": [
+     0.35845,
+     0.50175,
+     0.59955,
+     0.821,
+     0.91241
+    ],
+    "contrast": [
+     2.816164,
+     4.775983,
+     7.214863,
+     12.391678,
+     17.240141
+    ]
+   }
+  },
+  "Fashion, apparel & footwear": {
+   "n_train": 30,
+   "n_test": 13,
+   "params": {
+    "approachability": {
+     "train_mean": {
+      "roundness": 3.539755,
+      "descriptiveness": 1.4,
+      "lightness": 18.013633
+     },
+     "train_sd": {
+      "roundness": 1.753348,
+      "descriptiveness": 0.813676,
+      "lightness": 22.402098
+     },
+     "model_A_calibration": {
+      "intercept": 4.1,
+      "slope": 1.355406,
+      "note": "score_1to7 = clip(intercept + slope*baseline, 1, 7)"
+     },
+     "model_A_baseline_percentiles_in_industry": [
+      -0.895153,
+      -0.6119,
+      -0.466496,
+      -0.197131,
+      0.281538,
+      0.734349,
+      1.469216
+     ],
+     "model_B": {
+      "intercept": 4.1,
+      "weights_per_sd": {
+       "roundness": 0.163639,
+       "descriptiveness": 0.196919,
+       "lightness": 0.574601
+      },
+      "alpha": 10.0
+     },
+     "fit": {
+      "r_baseline_A": 0.526159,
+      "loo_r_model_B": 0.363101
+     }
+    },
+    "premiumness": {
+     "train_mean": {
+      "roundness": 3.539755,
+      "lightness": 18.013633,
+      "vividness": 17.490404,
+      "n_colours": 2.066667,
+      "complexity": 3.660382
+     },
+     "train_sd": {
+      "roundness": 1.753348,
+      "lightness": 22.402098,
+      "vividness": 28.592278,
+      "n_colours": 1.172481,
+      "complexity": 1.552184
+     },
+     "model_A_calibration": {
+      "intercept": 4.366667,
+      "slope": 2.355173,
+      "note": "score_1to7 = clip(intercept + slope*baseline, 1, 7)"
+     },
+     "model_A_baseline_percentiles_in_industry": [
+      -1.037924,
+      -0.807373,
+      -0.262432,
+      0.062487,
+      0.32812,
+      0.528187,
+      0.692475
+     ],
+     "model_B": {
+      "intercept": 4.366667,
+      "weights_per_sd": {
+       "roundness": -0.176424,
+       "lightness": -0.358726,
+       "vividness": -0.468861,
+       "n_colours": 0.145903,
+       "complexity": -0.439561
+      },
+      "alpha": 10.0
+     },
+     "fit": {
+      "r_baseline_A": 0.590587,
+      "loo_r_model_B": 0.527491
+     }
+    },
+    "excitement": {
+     "train_mean": {
+      "symmetry": 3.984413,
+      "vividness": 17.490404,
+      "warm_hue": 0.126254
+     },
+     "train_sd": {
+      "symmetry": 1.821185,
+      "vividness": 28.592278,
+      "warm_hue": 0.327431
+     },
+     "model_A_calibration": {
+      "intercept": 3.833333,
+      "slope": 0.35358,
+      "note": "score_1to7 = clip(intercept + slope*baseline, 1, 7)"
+     },
+     "model_A_baseline_percentiles_in_industry": [
+      -0.884381,
+      -0.656157,
+      -0.370492,
+      -0.160114,
+      0.202255,
+      1.333755,
+      1.924097
+     ],
+     "model_B": {
+      "intercept": 3.833333,
+      "weights_per_sd": {
+       "symmetry": 0.027892,
+       "vividness": 0.039461,
+       "warm_hue": 0.074227
+      },
+      "alpha": 100.0
+     },
+     "fit": {
+      "r_baseline_A": 0.175464,
+      "loo_r_model_B": -0.372943
+     }
+    }
+   },
+   "attribute_percentiles": {
+    "roundness": [
+     1.838706,
+     2.239824,
+     3.21452,
+     4.130588,
+     5.649397
+    ],
+    "lightness": [
+     0.761514,
+     1.696239,
+     10.628963,
+     31.040252,
+     60.789961
+    ],
+    "vividness": [
+     0.000104,
+     0.000266,
+     1.968541,
+     35.101791,
+     70.803549
+    ],
+    "n_colours": [
+     1.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0
+    ],
+    "complexity": [
+     2.138919,
+     2.44039,
+     3.75417,
+     4.933829,
+     5.695267
+    ],
+    "symmetry": [
+     2.171294,
+     2.980334,
+     4.029438,
+     4.899442,
+     6.899278
+    ],
+    "warm_hue": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.931691
+    ],
+    "descriptiveness": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     2.8
+    ],
+    "dominance": [
+     0.649975,
+     0.753101,
+     0.8883,
+     0.942288,
+     0.97182
+    ],
+    "contrast": [
+     3.147493,
+     9.037104,
+     16.908984,
+     20.2399,
+     20.651827
+    ]
+   }
+  },
+  "Packaged food & snacks": {
+   "n_train": 35,
+   "n_test": 15,
+   "params": {
+    "approachability": {
+     "train_mean": {
+      "roundness": 4.257138,
+      "descriptiveness": 2.428571,
+      "lightness": 42.225468
+     },
+     "train_sd": {
+      "roundness": 1.75915,
+      "descriptiveness": 1.595687,
+      "lightness": 22.954282
+     },
+     "model_A_calibration": {
+      "intercept": 5.457143,
+      "slope": 0.923406,
+      "note": "score_1to7 = clip(intercept + slope*baseline, 1, 7)"
+     },
+     "model_A_baseline_percentiles_in_industry": [
+      -1.50441,
+      -0.676424,
+      -0.473201,
+      -0.057993,
+      0.26642,
+      0.563706,
+      1.175548
+     ],
+     "model_B": {
+      "intercept": 5.457143,
+      "weights_per_sd": {
+       "roundness": 0.308871,
+       "descriptiveness": 0.239623,
+       "lightness": 0.181236
+      },
+      "alpha": 10.0
+     },
+     "fit": {
+      "r_baseline_A": 0.547995,
+      "loo_r_model_B": 0.370427
+     }
+    },
+    "premiumness": {
+     "train_mean": {
+      "roundness": 4.257138,
+      "lightness": 42.225468,
+      "vividness": 56.967632,
+      "n_colours": 3.285714,
+      "complexity": 3.39315
+     },
+     "train_sd": {
+      "roundness": 1.75915,
+      "lightness": 22.954282,
+      "vividness": 28.837643,
+      "n_colours": 1.426048,
+      "complexity": 1.564241
+     },
+     "model_A_calibration": {
+      "intercept": 3.0,
+      "slope": 1.363325,
+      "note": "score_1to7 = clip(intercept + slope*baseline, 1, 7)"
+     },
+     "model_A_baseline_percentiles_in_industry": [
+      -0.757204,
+      -0.561418,
+      -0.2722,
+      -0.013479,
+      0.226769,
+      0.547698,
+      1.64378
+     ],
+     "model_B": {
+      "intercept": 3.0,
+      "weights_per_sd": {
+       "roundness": -0.278,
+       "lightness": -0.159282,
+       "vividness": -0.143853,
+       "n_colours": -0.095774,
+       "complexity": 0.023706
+      },
+      "alpha": 30.0
+     },
+     "fit": {
+      "r_baseline_A": 0.538903,
+      "loo_r_model_B": 0.394893
+     }
+    },
+    "excitement": {
+     "train_mean": {
+      "symmetry": 3.957408,
+      "vividness": 56.967632,
+      "warm_hue": 0.489056
+     },
+     "train_sd": {
+      "symmetry": 1.847393,
+      "vividness": 28.837643,
+      "warm_hue": 0.462403
+     },
+     "model_A_calibration": {
+      "intercept": 3.285714,
+      "slope": 0.870237,
+      "note": "score_1to7 = clip(intercept + slope*baseline, 1, 7)"
+     },
+     "model_A_baseline_percentiles_in_industry": [
+      -1.510091,
+      -0.797532,
+      -0.598148,
+      0.070246,
+      0.531204,
+      0.915664,
+      1.006416
+     ],
+     "model_B": {
+      "intercept": 3.285714,
+      "weights_per_sd": {
+       "symmetry": 0.008516,
+       "vividness": 0.199493,
+       "warm_hue": 0.265766
+      },
+      "alpha": 30.0
+     },
+     "fit": {
+      "r_baseline_A": 0.424411,
+      "loo_r_model_B": 0.293009
+     }
+    }
+   },
+   "attribute_percentiles": {
+    "roundness": [
+     1.972159,
+     2.978055,
+     4.189129,
+     5.402617,
+     6.126158
+    ],
+    "lightness": [
+     12.315969,
+     26.521446,
+     44.4816,
+     49.839497,
+     53.452505
+    ],
+    "vividness": [
+     2.656715,
+     39.901209,
+     66.465791,
+     81.056177,
+     89.538773
+    ],
+    "n_colours": [
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0
+    ],
+    "complexity": [
+     1.483501,
+     2.40082,
+     3.790028,
+     4.617738,
+     5.796045
+    ],
+    "symmetry": [
+     2.074159,
+     2.822979,
+     3.904614,
+     6.247257,
+     6.817407
+    ],
+    "warm_hue": [
+     0.0,
+     0.0,
+     0.836157,
+     0.961882,
+     0.970737
+    ],
+    "descriptiveness": [
+     1.0,
+     1.0,
+     2.0,
+     3.0,
+     4.1
+    ],
+    "dominance": [
+     0.40466,
+     0.509069,
+     0.679373,
+     0.830775,
+     0.931473
+    ],
+    "contrast": [
+     3.975634,
+     4.511114,
+     5.47761,
+     10.578179,
+     16.26734
+    ]
+   }
+  }
+ },
+ "pooled_attribute_percentiles": {
+  "roundness": [
+   1.968909,
+   2.674706,
+   3.993565,
+   5.258955,
+   6.149345
+  ],
+  "lightness": [
+   1.332473,
+   10.773348,
+   29.071918,
+   47.358504,
+   56.634411
+  ],
+  "vividness": [
+   0.000173,
+   1.229172,
+   41.948381,
+   66.209268,
+   82.943351
+  ],
+  "n_colours": [
+   1.0,
+   2.0,
+   3.0,
+   4.0,
+   5.0
+  ],
+  "complexity": [
+   1.577941,
+   2.491793,
+   3.7735,
+   4.754879,
+   5.642203
+  ],
+  "symmetry": [
+   1.579349,
+   2.385944,
+   3.495592,
+   5.12901,
+   6.462725
+  ],
+  "warm_hue": [
+   0.0,
+   0.0,
+   0.0,
+   0.813444,
+   0.961371
+  ],
+  "descriptiveness": [
+   1.0,
+   1.0,
+   2.0,
+   3.0,
+   4.0
+  ],
+  "dominance": [
+   0.464626,
+   0.5795,
+   0.757861,
+   0.90037,
+   0.946272
+  ],
+  "contrast": [
+   3.555304,
+   4.932094,
+   9.66223,
+   16.855287,
+   20.39821
+  ]
+ },
+ "web_preprocessing_check": {
+  "note": "Uploads are trimmed to the logo (+2% margin) and padded to max 3.5:1 aspect. Re-running all 193 study logos through this pre-processing gives scores that correlate with the study scores at r = 0.994 (approachability), 0.957 (premiumness), 0.999 (excitement); mean absolute difference 0.04 / 0.17 / 0.00 points on the 1-7 scale."
+ },
+ "human_validation": {
+  "n_respondents": 152,
+  "n_pairs": 8,
+  "alignment_index": {
+   "premiumness": 39.2,
+   "approachability": 13.2,
+   "excitement": -0.7,
+   "overall": 17.2
+  },
+  "typical_human_index": {
+   "premiumness": 39.2,
+   "approachability": 14.7,
+   "excitement": 11.5
+  },
+  "pairs_in_predicted_direction": {
+   "premiumness": "8/8",
+   "approachability": "5/8",
+   "excitement": "2/8"
+  },
+  "confidence_label": {
+   "premiumness": "High",
+   "approachability": "Medium",
+   "excitement": "Experimental"
+  },
+  "respondents_note": "Wave 1: 152 human respondents, 8 pairs of held-back logos, 7-point scale (1 = Logo A much more, 4 = about equal, 7 = Logo B much more). Predictions from Models A and B, which agreed on all 24 questions."
+ },
+ "classmate_check": {
+  "n_raters": 10,
+  "n_logos": 20,
+  "r_ai_vs_humans": {
+   "approachability": 0.74,
+   "premiumness": 0.8,
+   "excitement": 0.69
+  }
+ },
+ "wave2_validation": {
+  "n_logos": 24,
+  "n_new_logos": 16,
+  "n_ratings": 5112,
+  "respondents": {
+   "human_responses": 29,
+   "human_after_attention_check": 26,
+   "ai_simulated_responses": 120,
+   "ai_simulated_after_attention_check": 116,
+   "total_analysed": 142
+  },
+  "predictions_frozen_before_data": true,
+  "note": "Among human respondents the holistic AI rating predicted premiumness on unseen logos well, including with brand names masked; approachability and excitement were not predicted reliably. v1.1 keeps the AI rating as the headline score with the existing confidence badges.",
+  "human_only_r_on_new_logos": {
+   "holistic_ai_rating": {
+    "approachability": {
+     "r": 0.2,
+     "ci95": [
+      -0.15,
+      0.41
+     ]
+    },
+    "premiumness": {
+     "r": 0.79,
+     "ci95": [
+      0.65,
+      0.83
+     ]
+    },
+    "excitement": {
+     "r": 0.03,
+     "ci95": [
+      -0.17,
+      0.22
+     ]
+    }
+   },
+   "design_model_A": {
+    "approachability": {
+     "r": 0.2,
+     "ci95": [
+      -0.17,
+      0.48
+     ]
+    },
+    "premiumness": {
+     "r": 0.14,
+     "ci95": [
+      -0.04,
+      0.3
+     ]
+    },
+    "excitement": {
+     "r": -0.11,
+     "ci95": [
+      -0.29,
+      0.13
+     ]
+    }
+   },
+   "method": "26 human respondents, 16 new logos, 95% intervals from 4,000 bootstrap resamples of respondents."
+  },
+  "blind_test_premiumness": {
+   "n_logos": 13,
+   "r_with_humans_name_masked": 0.71,
+   "r_with_humans_name_visible": 0.9,
+   "r_masked_vs_visible": 0.79
+  },
+  "pooled_r_note": "Correlations including the AI-simulated respondents (0.77 / 0.88 / 0.92) mostly reflect agreement between AI systems and must not be shown as human validation."
+ },
+ "survey_evidence": {
+  "warm_hue_raises_approachability": {
+   "pooled": {
+    "effect": 0.38,
+    "p": 0.02
+   },
+   "humans_only": {
+    "effect": 0.26,
+    "ci95": [
+     0.06,
+     0.46
+    ]
+   }
+  },
+  "brand_familiarity": {
+   "approachability": 0.5,
+   "premiumness": 0.4
+  },
+  "industry_vs_beauty_beverages": {
+   "approachability": 0.98,
+   "premiumness": -1.61,
+   "excitement": 1.46
+  },
+  "logo_specific_share_of_variance": {
+   "approachability": 0.29,
+   "premiumness": 0.54,
+   "excitement": 0.46
+  }
+ },
+ "model_fit_to_ai_rater": {
+  "n_logos": 134,
+  "model_A_r_avg": 0.45,
+  "model_B_leave_one_out_r_avg": 0.22
+ }
+}

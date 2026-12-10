@@ -1,0 +1,26 @@
+name: unpack-upload
+on:
+  push:
+    branches: [main]
+    paths: ['MANIFEST', '.github/workflows/unpack.yml']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild archive and publish a clean first commit
+        run: |
+          set -e
+          sha256sum -c MANIFEST && cat part_* > /tmp/repo.tgz
+          mkdir /tmp/r && tar xzf /tmp/repo.tgz -C /tmp/r
+          cp .github/workflows/unpack.yml /tmp/unpack.yml
+          git checkout --orphan clean
+          git rm -rf -q .
+          git clean -fdq
+          cp -a /tmp/r/. .
+          mkdir -p .github/workflows && cp /tmp/unpack.yml .github/workflows/unpack.yml
+          git add -A
+          git -c user.name="Pranit Rastogi" -c user.email="pranit14-pro@users.noreply.github.com" commit -q -m "LogoLens logo perception study: code, data, surveys, report and web app"
+          git push -f origin clean:main

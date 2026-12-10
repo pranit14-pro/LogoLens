@@ -1,0 +1,35 @@
+sample,parameter,feature,expected,shared_effect,shared_p,human_effect,persona_effect,persona_minus_human,difference_p,flag,twostage_shared,twostage_shared_p,twostage_diff_p,converged
+attentive only,Approachable,roundness,+,0.26,0.029,0.05,0.48,0.42,0.04,DIFFERS,0.16,0.188,0.047,True
+attentive only,Approachable,descriptiveness,+,0.15,0.177,0.03,0.26,0.22,0.273,,0.18,0.057,0.175,True
+attentive only,Approachable,lightness,+,0.29,0.006,0.25,0.33,0.07,0.706,,0.33,0.0,0.67,True
+attentive only,Approachable,knew,,0.64,0.0,0.8,0.49,-0.3,0.248,,1.03,0.001,0.897,True
+attentive only,Approachable,(panel level shift),,,,,,-0.01,0.96,,,,,True
+attentive only,Premium,roundness,-,-0.36,0.132,-0.15,-0.57,-0.42,0.269,,-0.33,0.35,0.008,True
+attentive only,Premium,lightness,-,-0.0,0.987,0.07,-0.07,-0.14,0.765,,-0.04,0.924,0.215,True
+attentive only,Premium,vividness,-,-0.59,0.051,-0.63,-0.55,0.08,0.874,,-0.56,0.277,0.301,True
+attentive only,Premium,n_colours,-,-0.35,0.046,-0.31,-0.39,-0.08,0.813,,-0.35,0.097,0.594,True
+attentive only,Premium,complexity,-,-0.11,0.521,0.02,-0.24,-0.26,0.429,,-0.11,0.471,0.005,True
+attentive only,Premium,knew,,0.34,0.016,0.29,0.39,0.1,0.726,,0.2,0.699,0.044,True
+attentive only,Premium,(panel level shift),,,,,,-0.29,0.329,,,,,True
+attentive only,Exciting,symmetry,-,0.25,0.127,0.3,0.2,-0.1,0.742,,0.35,0.079,0.732,True
+attentive only,Exciting,vividness,+,-0.01,0.982,-0.37,0.35,0.72,0.22,,-0.14,0.703,0.513,True
+attentive only,Exciting,warm_hue,+,0.24,0.416,0.38,0.1,-0.28,0.629,,0.31,0.239,0.834,True
+attentive only,Exciting,knew,,0.22,0.114,0.33,0.1,-0.23,0.408,,0.78,0.08,0.198,True
+attentive only,Exciting,(panel level shift),,,,,,-0.21,0.518,,,,,True
+everyone,Approachable,roundness,+,0.24,0.044,0.02,0.45,0.43,0.032,DIFFERS,0.12,0.29,0.023,True
+everyone,Approachable,descriptiveness,+,0.12,0.253,-0.01,0.25,0.26,0.179,,0.15,0.101,0.126,True
+everyone,Approachable,lightness,+,0.29,0.005,0.25,0.32,0.07,0.709,,0.32,0.0,0.707,True
+everyone,Approachable,knew,,0.61,0.0,0.65,0.58,-0.07,0.771,,1.04,0.001,0.852,True
+everyone,Approachable,(panel level shift),,,,,,-0.09,0.689,,,,,True
+everyone,Premium,roundness,-,-0.34,0.137,-0.15,-0.52,-0.37,0.307,,-0.32,0.322,0.054,True
+everyone,Premium,lightness,-,-0.03,0.896,-0.0,-0.06,-0.06,0.888,,-0.05,0.901,0.276,True
+everyone,Premium,vividness,-,-0.53,0.068,-0.52,-0.54,-0.02,0.968,,-0.51,0.286,0.36,True
+everyone,Premium,n_colours,-,-0.3,0.066,-0.24,-0.36,-0.12,0.705,,-0.31,0.119,0.45,True
+everyone,Premium,complexity,-,-0.12,0.464,-0.01,-0.23,-0.22,0.47,,-0.12,0.399,0.021,True
+everyone,Premium,knew,,0.26,0.055,0.14,0.38,0.24,0.38,,0.2,0.689,0.029,True
+everyone,Premium,(panel level shift),,,,,,-0.32,0.248,,,,,True
+everyone,Exciting,symmetry,-,0.24,0.133,0.28,0.21,-0.07,0.813,,0.34,0.083,0.718,True
+everyone,Exciting,vividness,+,-0.0,0.989,-0.31,0.3,0.61,0.278,,-0.14,0.692,0.553,True
+everyone,Exciting,warm_hue,+,0.22,0.438,0.32,0.12,-0.21,0.716,,0.29,0.252,0.904,True
+everyone,Exciting,knew,,0.23,0.078,0.3,0.15,-0.15,0.558,,0.8,0.063,0.212,True
+everyone,Exciting,(panel level shift),,,,,,-0.2,0.508,,,,,True

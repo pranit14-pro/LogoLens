@@ -1,0 +1,73 @@
+industry,parameter,attribute,expected_sign,weight_per_sd,sign_matches
+Automotive,approachability,roundness,1,0.016119100778936166,True
+Automotive,approachability,descriptiveness,1,-0.07333400920645645,False
+Automotive,approachability,lightness,1,-0.017347334561546773,False
+Automotive,approachability,(intercept),0,3.838709677419355,True
+Automotive,premiumness,roundness,-1,-0.08861678377906519,True
+Automotive,premiumness,lightness,-1,0.09796063856556529,False
+Automotive,premiumness,vividness,-1,-0.950264020437946,True
+Automotive,premiumness,n_colours,-1,0.1690210332360769,False
+Automotive,premiumness,complexity,-1,-0.16390305928617327,True
+Automotive,premiumness,(intercept),0,4.483870967741935,True
+Automotive,excitement,symmetry,-1,-0.009111996488645347,True
+Automotive,excitement,vividness,1,0.08134697033650333,True
+Automotive,excitement,warm_hue,1,0.08738111507637429,True
+Automotive,excitement,(intercept),0,4.129032258064516,True
+Automotive,trustworthiness,descriptiveness,1,-0.03128304525111439,False
+Automotive,trustworthiness,roundness,-1,-0.047612865502707845,True
+Automotive,trustworthiness,blue_hue,1,0.04506393982286826,True
+Automotive,trustworthiness,(intercept),0,5.225806451612903,True
+Beverages – non-alcoholic,approachability,roundness,1,0.30606632683851365,True
+Beverages – non-alcoholic,approachability,descriptiveness,1,0.3444717506507017,True
+Beverages – non-alcoholic,approachability,lightness,1,0.3237126740928274,True
+Beverages – non-alcoholic,approachability,(intercept),0,5.064516129032258,True
+Beverages – non-alcoholic,premiumness,roundness,-1,-0.11844928316176465,True
+Beverages – non-alcoholic,premiumness,lightness,-1,-0.12285736280558217,True
+Beverages – non-alcoholic,premiumness,vividness,-1,-0.13040686136731067,True
+Beverages – non-alcoholic,premiumness,n_colours,-1,-0.06875564397291213,True
+Beverages – non-alcoholic,premiumness,complexity,-1,-0.09010349155962245,True
+Beverages – non-alcoholic,premiumness,(intercept),0,3.064516129032258,True
+Beverages – non-alcoholic,excitement,symmetry,-1,-0.18931585459010283,True
+Beverages – non-alcoholic,excitement,vividness,1,-0.021569087186486438,False
+Beverages – non-alcoholic,excitement,warm_hue,1,0.16343077440312384,True
+Beverages – non-alcoholic,excitement,(intercept),0,4.548387096774194,True
+Beverages – non-alcoholic,trustworthiness,descriptiveness,1,0.07656075662900871,True
+Beverages – non-alcoholic,trustworthiness,roundness,-1,0.014879028052185668,False
+Beverages – non-alcoholic,trustworthiness,blue_hue,1,-0.006352205564338278,False
+Beverages – non-alcoholic,trustworthiness,(intercept),0,4.516129032258065,True
+"Fashion, apparel & footwear",approachability,roundness,1,0.16363919678609506,True
+"Fashion, apparel & footwear",approachability,descriptiveness,1,0.19691866305383324,True
+"Fashion, apparel & footwear",approachability,lightness,1,0.5746012403372596,True
+"Fashion, apparel & footwear",approachability,(intercept),0,4.1,True
+"Fashion, apparel & footwear",premiumness,roundness,-1,-0.17642388634335363,True
+"Fashion, apparel & footwear",premiumness,lightness,-1,-0.3587255749301167,True
+"Fashion, apparel & footwear",premiumness,vividness,-1,-0.46886138510001985,True
+"Fashion, apparel & footwear",premiumness,n_colours,-1,0.1459030235898666,False
+"Fashion, apparel & footwear",premiumness,complexity,-1,-0.4395609020708461,True
+"Fashion, apparel & footwear",premiumness,(intercept),0,4.366666666666666,True
+"Fashion, apparel & footwear",excitement,symmetry,-1,0.02789212406662396,False
+"Fashion, apparel & footwear",excitement,vividness,1,0.03946127907081088,True
+"Fashion, apparel & footwear",excitement,warm_hue,1,0.0742266843442014,True
+"Fashion, apparel & footwear",excitement,(intercept),0,3.8333333333333335,True
+"Fashion, apparel & footwear",trustworthiness,descriptiveness,1,0.02206690034590853,True
+"Fashion, apparel & footwear",trustworthiness,roundness,-1,-0.005868377401220867,True
+"Fashion, apparel & footwear",trustworthiness,blue_hue,1,-0.03211617840913493,False
+"Fashion, apparel & footwear",trustworthiness,(intercept),0,4.9,True
+Packaged food & snacks,approachability,roundness,1,0.3088714393126422,True
+Packaged food & snacks,approachability,descriptiveness,1,0.23962303416981295,True
+Packaged food & snacks,approachability,lightness,1,0.18123621585221036,True
+Packaged food & snacks,approachability,(intercept),0,5.457142857142857,True
+Packaged food & snacks,premiumness,roundness,-1,-0.2780002796898791,True
+Packaged food & snacks,premiumness,lightness,-1,-0.15928244536889094,True
+Packaged food & snacks,premiumness,vividness,-1,-0.14385340320468953,True
+Packaged food & snacks,premiumness,n_colours,-1,-0.09577362294723339,True
+Packaged food & snacks,premiumness,complexity,-1,0.023705813987141038,False
+Packaged food & snacks,premiumness,(intercept),0,3.0,True
+Packaged food & snacks,excitement,symmetry,-1,0.008515503644172077,False
+Packaged food & snacks,excitement,vividness,1,0.1994931566408842,True
+Packaged food & snacks,excitement,warm_hue,1,0.265766090034429,True
+Packaged food & snacks,excitement,(intercept),0,3.2857142857142856,True
+Packaged food & snacks,trustworthiness,descriptiveness,1,0.2911427167132739,True
+Packaged food & snacks,trustworthiness,roundness,-1,-0.17808320758710858,True
+Packaged food & snacks,trustworthiness,blue_hue,1,0.30094068143728275,True
+Packaged food & snacks,trustworthiness,(intercept),0,5.0,True

@@ -1,0 +1,13 @@
+pair_id,use,industry,logo_A_id,logo_A,logo_B_id,logo_B,AI_B_approachability,gap_B_approachability,AI_A_approachability,AI_B_premiumness,gap_B_premiumness,AI_A_premiumness,AI_B_excitement,gap_B_excitement,AI_A_excitement
+BEAU-1,survey,Beauty & personal care,154,Colgate,166,CoverGirl,A,1.2,A,B,-3.62,B,A,0.24,A
+BEAU-2,survey,Beauty & personal care,51,Aveda,61,Band Aid,B,-1.25,B,A,3.3,A,B,-0.26,B
+BEAU-3,backup,Beauty & personal care,290,Head & Shoulders,401,Maybelline,A,1.11,A,B,-2.95,B,A,0.04,A
+BEV-1,survey,Beverages – non-alcoholic,153,Coca-Cola Zero,4,7UP,B,-1.44,B,A,0.76,A,B,-0.47,B
+BEV-2,survey,Beverages – non-alcoholic,665,Vitamin Water,400,Maxwell House,B,-1.16,B,A,0.52,A,A,0.35,A
+BEV-3,backup,Beverages – non-alcoholic,192,Diet Mountain Dew,230,Fanta,B,-0.79,B,B,-0.28,B,A,0.73,A
+FASH-1,survey,"Fashion, apparel & footwear",447,New Balance,150,Coach,A,1.08,A,B,-3.46,B,A,0.31,A
+FASH-2,survey,"Fashion, apparel & footwear",493,PayLess,547,Reebok,A,2.19,A,B,-2.01,B,A,0.29,A
+FASH-3,backup,"Fashion, apparel & footwear",7,Abercrombie & Fitch,115,Carters,B,-1.71,B,A,2.41,A,B,-0.05,B
+FOOD-1,survey,Packaged food & snacks,536,Quaker Oats,294,Heinz,B,-0.82,B,A,0.89,A,B,-1.12,B
+FOOD-2,survey,Packaged food & snacks,604,Stouffers,580,Slim Fast,B,-0.9,B,A,0.69,A,B,-1.06,B
+FOOD-3,backup,Packaged food & snacks,308,Hot/Lean Pockets,185,Del Monte,B,-0.43,B,A,1.07,A,B,-0.94,B

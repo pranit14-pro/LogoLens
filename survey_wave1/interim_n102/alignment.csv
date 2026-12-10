@@ -1,0 +1,21 @@
+group,index,lo,hi,pairs_matched,pair_level_p
+OVERALL,18.8,15.5,22.1,6/8,0.03
+approachability,16.3,10.8,21.5,6/8,0.15
+premiumness,39.1,31.9,45.9,8/8,0.0
+excitement,1.1,-4.2,6.3,3/8,0.91
+ind BEAU,38.0,32.6,43.4,2/2,
+ind BEV,15.8,10.7,20.9,2/2,
+ind FASH,16.0,11.5,20.8,1/2,
+ind FOOD,5.4,0.0,10.9,1/2,
+appro x BEAU,46.7,37.9,55.1,2/2,
+appro x BEV,18.8,8.2,29.2,2/2,
+appro x FASH,2.3,-6.5,11.3,1/2,
+appro x FOOD,-2.8,-12.7,7.0,1/2,
+premi x BEAU,55.4,45.3,64.5,2/2,
+premi x BEV,41.3,30.7,51.5,2/2,
+premi x FASH,41.8,32.4,50.5,2/2,
+premi x FOOD,18.0,8.7,27.3,2/2,
+excit x BEAU,11.9,0.5,22.7,1/2,
+excit x BEV,-12.7,-20.6,-5.4,0/2,
+excit x FASH,3.9,-4.2,11.8,1/2,
+excit x FOOD,1.1,-7.7,9.8,1/2,

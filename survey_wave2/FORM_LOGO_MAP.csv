@@ -1,0 +1,25 @@
+code,version,position,industry,source,brand,ref
+L01,1,1,beauty & personal care,new,Natura siberica,BEAU-N1
+L02,1,2,"fashion, apparel & footwear",new,hummel,FASH-N1
+L03,1,3,non-alcoholic beverages,new,Lurisia,BEV-N1
+L04,1,4,packaged food & snacks,new,Amedei,FOOD-N1
+L05,1,5,"fashion, apparel & footwear",old,PayLess,wave1 FASH-2 A (brand_id 493)
+L06,1,6,non-alcoholic beverages,old,Coca-Cola Zero,wave1 BEV-1 A (brand_id 153)
+L07,1,7,packaged food & snacks,old,Quaker Oats,wave1 FOOD-1 A (brand_id 536)
+L08,1,8,beauty & personal care,old,Colgate,wave1 BEAU-1 A (brand_id 154)
+L09,1,9,non-alcoholic beverages,new,kofola,BEV-N3
+L10,1,10,packaged food & snacks,new,Taffel,FOOD-N3
+L11,1,11,beauty & personal care,new,omorovicza,BEAU-N3
+L12,1,12,"fashion, apparel & footwear",new,rodd and gunn,FASH-N3
+L13,2,1,"fashion, apparel & footwear",new,Faguo,FASH-N4
+L14,2,2,beauty & personal care,new,urtekram,BEAU-N4
+L15,2,3,packaged food & snacks,new,kras,FOOD-N4
+L16,2,4,non-alcoholic beverages,new,Fructal,BEV-N4
+L17,2,5,non-alcoholic beverages,old,7UP,wave1 BEV-1 B (brand_id 4)
+L18,2,6,"fashion, apparel & footwear",old,Reebok,wave1 FASH-2 B (brand_id 547)
+L19,2,7,beauty & personal care,old,CoverGirl,wave1 BEAU-1 B (brand_id 166)
+L20,2,8,packaged food & snacks,old,Heinz,wave1 FOOD-1 B (brand_id 294)
+L21,2,9,packaged food & snacks,new,Maison Dandoy,FOOD-N2
+L22,2,10,non-alcoholic beverages,new,Radenska,BEV-N2
+L23,2,11,"fashion, apparel & footwear",new,mammut,FASH-N2
+L24,2,12,beauty & personal care,new,magrada,BEAU-N2

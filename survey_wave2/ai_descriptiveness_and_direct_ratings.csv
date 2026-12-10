@@ -1,0 +1,17 @@
+logo_id,brand,descriptiveness,desc_reason,ai_approachability,ai_premiumness,ai_excitement
+FOOD-N1,Amedei,1,Abstract monogram and plain wordmark; no product cue,2,7,2
+FOOD-N2,Maison Dandoy,3,Windmill plus the word Speculoos names the product type,4,5,2
+FOOD-N3,Taffel,3,The word SNACKS names the category,5,1,7
+FOOD-N4,kras,1,Heraldic crest and wordmark; no product cue,5,3,4
+BEV-N1,Lurisia,4,Figure at a spring hints at water; text says beverages,3,5,3
+BEV-N2,Radenska,1,Script wordmark and hearts; no drink cue,5,3,4
+BEV-N3,kofola,2,Leaf-like mark only loosely hints at herbal drink,6,2,5
+BEV-N4,Fructal,6,Fruit tree shows the fruit the juice comes from,5,2,4
+FASH-N1,hummel,1,Abstract bee mark and wordmark,5,2,5
+FASH-N2,mammut,1,Mammoth mascot; nothing about apparel,4,3,5
+FASH-N3,rodd and gunn,2,Hunting dog hints at country lifestyle only,3,6,2
+FASH-N4,Faguo,2,Tree hints at eco values; not apparel,5,4,3
+BEAU-N1,Natura siberica,3,Ornament with text about natural ingredients,3,4,2
+BEAU-N2,magrada,4,Lotus hints at natural beauty,5,6,3
+BEAU-N3,omorovicza,2,Sunburst hints at radiance only,5,6,2
+BEAU-N4,urtekram,4,Plants hint at natural cosmetics; text says beauty,5,3,3

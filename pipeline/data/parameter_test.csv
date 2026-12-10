@@ -1,0 +1,9 @@
+industry,parameter,drivers,loo_r_model_B,r_baseline_A
+Automotive,excitement,"symmetry (−), vividness (+), warm_hue (+)",-0.19787125160213434,0.2972804532959212
+Beverages – non-alcoholic,excitement,"symmetry (−), vividness (+), warm_hue (+)",-0.06340372152988714,0.25766345560004444
+"Fashion, apparel & footwear",excitement,"symmetry (−), vividness (+), warm_hue (+)",-0.37294292995263095,0.17546426594419512
+Packaged food & snacks,excitement,"symmetry (−), vividness (+), warm_hue (+)",0.29300870705933846,0.4244105980177784
+Automotive,modernity,"complexity (−), n_colours (−), descriptiveness (−)",-0.6548165893584846,0.17494116985708
+Beverages – non-alcoholic,modernity,"complexity (−), n_colours (−), descriptiveness (−)",-0.24087075742452846,0.34071789408284436
+"Fashion, apparel & footwear",modernity,"complexity (−), n_colours (−), descriptiveness (−)",0.36973022120404403,0.5342859896566656
+Packaged food & snacks,modernity,"complexity (−), n_colours (−), descriptiveness (−)",-0.5160071142416405,0.004610815355131812

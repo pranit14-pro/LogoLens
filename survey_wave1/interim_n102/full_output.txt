@@ -1,0 +1,120 @@
+n respondents 102 | model A and B same direction on all items: True
+
+=== DATA QUALITY ===
+straight-liners (all 24 same): 0
+distinct values used per person: {2: 3, 3: 12, 4: 9, 5: 23, 6: 22, 7: 33}
+share of answers at 1 or 7 overall: 0.35; respondents with >=75% extremes: 19
+share of answers = 4: 0.12
+share of pairs where all 3 answers identical: 0.18; respondents doing it on >=6/8 pairs: 5
+answer distribution: {1: 483, 2: 413, 3: 216, 4: 284, 5: 253, 6: 427, 7: 372}
+IIMA emails: 30 other: 72
+
+=== PAIR-LEVEL HUMAN PREFERENCE (P: + = Logo A, - = Logo B) ===
+  pair                          logos pred  gapB  gapA  human_mean    lo    hi  pctA  pctEq  pctB     d  align   verdict
+BEAU-1           Colgate vs CoverGirl    A  1.20  1.39        2.07  1.78  2.36    86      3    11  1.37     69     MATCH
+BEAU-2              Aveda vs Band Aid    B -1.25 -1.28       -0.74 -1.14 -0.33    29      6    65 -0.35     25     MATCH
+ BEV-1          Coca-Cola Zero vs 7UP    B -1.44 -1.53       -0.52 -0.94 -0.10    29     11    60 -0.24     17     MATCH
+ BEV-2 Vitamin Water vs Maxwell House    B -1.16 -1.22       -0.61 -0.98 -0.24    26     14    60 -0.32     20     MATCH
+FASH-1           New Balance vs Coach    A  1.08  0.54        0.93  0.56  1.30    63     15    23  0.49     31     MATCH
+FASH-2              PayLess vs Reebok    A  2.19  1.91       -0.79 -1.17 -0.41    23     19    59 -0.40    -26  MISMATCH
+FOOD-1           Quaker Oats vs Heinz    B -0.82 -1.09        0.22 -0.18  0.61    47     15    38  0.11     -7 undecided
+FOOD-2         Stouffers vs Slim Fast    B -0.90 -1.28       -0.05 -0.43  0.33    41     11    48 -0.02      2 undecided
+
+  pair                          logos pred  gapB  gapA  human_mean    lo    hi  pctA  pctEq  pctB     d  align   verdict
+BEAU-1           Colgate vs CoverGirl    B -3.62 -1.52       -1.62 -1.98 -1.26    14      5    81 -0.87     54     MATCH
+BEAU-2              Aveda vs Band Aid    A  3.30  1.51        1.71  1.35  2.06    81      4    15  0.94     57     MATCH
+ BEV-1          Coca-Cola Zero vs 7UP    A  0.76  1.08        1.54  1.20  1.87    81      3    16  0.89     51     MATCH
+ BEV-2 Vitamin Water vs Maxwell House    A  0.52  0.84        0.94  0.53  1.35    70      5    25  0.45     31     MATCH
+FASH-1           New Balance vs Coach    B -3.46 -1.02       -1.28 -1.66 -0.91    20      5    75 -0.66     43     MATCH
+FASH-2              PayLess vs Reebok    B -2.01 -1.49       -1.23 -1.56 -0.89    17     16    68 -0.70     41     MATCH
+FOOD-1           Quaker Oats vs Heinz    A  0.89  0.30        0.09 -0.30  0.47    43     14    43  0.04      3 undecided
+FOOD-2         Stouffers vs Slim Fast    A  0.69  0.93        0.99  0.61  1.37    72      6    23  0.51     33     MATCH
+
+  pair                          logos pred  gapB  gapA  human_mean    lo    hi  pctA  pctEq  pctB     d  align   verdict
+BEAU-1           Colgate vs CoverGirl    A  0.24  1.96        0.79  0.42  1.17    59     12    29  0.41     26     MATCH
+BEAU-2              Aveda vs Band Aid    B -0.26 -1.69        0.08 -0.33  0.48    40     19    41  0.04     -3 undecided
+ BEV-1          Coca-Cola Zero vs 7UP    B -0.47 -2.07        0.35 -0.06  0.77    53      9    38  0.16    -12 undecided
+ BEV-2 Vitamin Water vs Maxwell House    A  0.35  0.09       -0.41 -0.80 -0.02    30     19    51 -0.21    -14  MISMATCH
+FASH-1           New Balance vs Coach    A  0.31  2.06        1.37  1.02  1.73    72     12    17  0.75     46     MATCH
+FASH-2              PayLess vs Reebok    A  0.29  1.75       -1.14 -1.47 -0.80    15     19    67 -0.66    -38  MISMATCH
+FOOD-1           Quaker Oats vs Heinz    B -1.12 -0.99        0.07 -0.30  0.44    40     25    34  0.04     -2 undecided
+FOOD-2         Stouffers vs Slim Fast    B -1.06 -2.45       -0.14 -0.52  0.25    39     16    45 -0.07      5 undecided
+
+=== ALIGNMENT INDEX (-100..+100), 95% respondent-bootstrap CI ===
+          group  index    lo   hi pairs_matched  pair_level_p
+        OVERALL   18.8  15.5 22.1           6/8          0.03
+approachability   16.3  10.8 21.5           6/8          0.15
+    premiumness   39.1  31.9 45.9           8/8          0.00
+     excitement    1.1  -4.2  6.3           3/8          0.91
+       ind BEAU   38.0  32.6 43.4           2/2           NaN
+        ind BEV   15.8  10.7 20.9           2/2           NaN
+       ind FASH   16.0  11.5 20.8           1/2           NaN
+       ind FOOD    5.4   0.0 10.9           1/2           NaN
+   appro x BEAU   46.7  37.9 55.1           2/2           NaN
+    appro x BEV   18.8   8.2 29.2           2/2           NaN
+   appro x FASH    2.3  -6.5 11.3           1/2           NaN
+   appro x FOOD   -2.8 -12.7  7.0           1/2           NaN
+   premi x BEAU   55.4  45.3 64.5           2/2           NaN
+    premi x BEV   41.3  30.7 51.5           2/2           NaN
+   premi x FASH   41.8  32.4 50.5           2/2           NaN
+   premi x FOOD   18.0   8.7 27.3           2/2           NaN
+   excit x BEAU   11.9   0.5 22.7           1/2           NaN
+    excit x BEV  -12.7 -20.6 -5.4           0/2           NaN
+   excit x FASH    3.9  -4.2 11.8           1/2           NaN
+   excit x FOOD    1.1  -7.7  9.8           1/2           NaN
+
+=== CALIBRATION: predicted gap vs human mean P (Spearman / Pearson) ===
+approachability  modelB rho=0.26 r=0.42 | modelA rho=0.14 r=0.45
+premiumness      modelB rho=0.86 r=0.93 | modelA rho=0.98 r=0.99
+excitement       modelB rho=-0.02 r=0.07 | modelA rho=0.31 r=0.19
+pooled 24 items (z within param): modelB r=0.54  modelA r=0.60
+
+=== HUMAN BENCHMARK (each person vs rest of crowd, leave-one-out) ===
+ALL              typical-human index=27.3 [24.2,30.3]   model index=18.8   model/human = 0.69
+approachability  typical-human index=24.7 [20.0,29.5]   model index=16.3   model/human = 0.66
+premiumness      typical-human index=39.1 [32.1,45.8]   model index=39.1   model/human = 1.00
+excitement       typical-human index=18.1 [14.6,21.8]   model index=1.1   model/human = 0.06
+median person-vs-crowd r across 24 items: 0.54 (IQR 0.31-0.68); share negative: 0.05
+
+=== RELIABILITY (split-half of item means, Spearman-Brown, 2000 splits) ===
+ALL              SB reliability = 0.97
+approachability  SB reliability = 0.97
+premiumness      SB reliability = 0.99
+excitement       SB reliability = 0.94
+
+=== STABILITY: first half vs second half of respondents (by time) ===
+r between halves of 24 item means: 0.95; sign flips: 3/24
+  approachability  index first half 16.6  second half 15.9
+  premiumness      index first half 44.4  second half 33.8
+  excitement       index first half -0.8  second half 2.9
+
+=== IIMA vs other respondents ===
+ALL              IIMA 25.7 [19.8,32.5]   other 15.9 [12.2,19.5]
+approachability  IIMA 22.5 [11.8,32.9]   other 13.7 [7.3,19.9]
+premiumness      IIMA 56.7 [51.1,62.4]   other 31.8 [22.8,40.4]
+excitement       IIMA -1.9 [-12.2,9.2]   other 2.3 [-3.6,7.9]
+r of item means IIMA vs other: 0.88
+
+=== CORRELATION BETWEEN PARAMETERS (within person, across 8 pairs) ===
+appro-premi: median within-person rho -0.17
+appro-excit: median within-person rho 0.44
+premi-excit: median within-person rho 0.24
+item-mean correlation: {'approachability': {'approachability': 1.0, 'excitement': 0.72, 'premiumness': -0.67}, 'excitement': {'approachability': 0.72, 'excitement': 1.0, 'premiumness': -0.23}, 'premiumness': {'approachability': -0.67, 'excitement': -0.23, 'premiumness': 1.0}}
+
+=== POSITION (left = Logo A) ===
+mean P over all 24 items: 0.11  (approach+premium cancel by design: mean P of those two = 0.10)
+
+=== MIXED MODEL: align ~ 1 + (1|respondent), pair as variance component ===
+approachability  intercept=0.49 (index 16.3), 95% CI index [-3.8,36.3], p=0.1114
+premiumness      intercept=1.17 (index 39.1), 95% CI index [25.8,52.5], p=0.0000
+excitement       intercept=0.03 (index 1.1), 95% CI index [-39.4,41.5], p=0.9590
+
+=== OLD CATEGORICAL RULE (1-3 A / 4 eq / 5-7 B): majority direction hit rate ===
+approachability  6/8 pairs
+premiumness      7/8 pairs
+excitement       4/8 pairs
+
+=== PRECISION: CI half-width now vs projected at n=200 ===
+approachability  now ±5.3  -> n=200 approx ±3.8
+premiumness      now ±6.8  -> n=200 approx ±4.9
+excitement       now ±5.1  -> n=200 approx ±3.7

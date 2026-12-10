@@ -1,0 +1,182 @@
+[
+ {
+  "file": "colgate_154.png",
+  "industry": "Beauty & personal care",
+  "descriptiveness": 1.0,
+  "tolerance": 0.05,
+  "expected": {
+   "scores": {
+    "approachability": {
+     "score": 4.31,
+     "score_model_B": 4.4
+    },
+    "premiumness": {
+     "score": 1.11,
+     "score_model_B": 1.06
+    },
+    "excitement": {
+     "score": 3.21,
+     "score_model_B": 3.35
+    }
+   },
+   "attributes": {
+    "roundness": 5.66,
+    "symmetry": 5.86,
+    "complexity": 4.95,
+    "lightness": 50.33,
+    "vividness": 87.13,
+    "hue": 32.19,
+    "n_colours": 2,
+    "dominance": 0.9,
+    "contrast": 4.43,
+    "warm_hue": 0.95,
+    "descriptiveness": 1.0
+   },
+   "main_colour": "#ec192d"
+  }
+ },
+ {
+  "file": "covergirl_166.png",
+  "industry": "Beauty & personal care",
+  "descriptiveness": 1.0,
+  "tolerance": 0.05,
+  "expected": {
+   "scores": {
+    "approachability": {
+     "score": 2.83,
+     "score_model_B": 3.1
+    },
+    "premiumness": {
+     "score": 4.31,
+     "score_model_B": 4.6
+    },
+    "excitement": {
+     "score": 3.12,
+     "score_model_B": 3.04
+    }
+   },
+   "attributes": {
+    "roundness": 1.0,
+    "symmetry": 1.88,
+    "complexity": 4.6,
+    "lightness": 1.23,
+    "vividness": 0.0,
+    "hue": null,
+    "n_colours": 4,
+    "dominance": 0.53,
+    "contrast": 20.44,
+    "warm_hue": 0.0,
+    "descriptiveness": 1.0
+   },
+   "main_colour": "#040404"
+  }
+ },
+ {
+  "file": "sample_452.png",
+  "industry": "Fashion, apparel & footwear",
+  "descriptiveness": 1.0,
+  "tolerance": 0.05,
+  "expected": {
+   "scores": {
+    "approachability": {
+     "score": 3.34,
+     "score_model_B": 3.48
+    },
+    "premiumness": {
+     "score": 6.0,
+     "score_model_B": 5.2
+    },
+    "excitement": {
+     "score": 3.83,
+     "score_model_B": 3.75
+    }
+   },
+   "attributes": {
+    "roundness": 2.82,
+    "symmetry": 2.17,
+    "complexity": 2.51,
+    "lightness": 0.4,
+    "vividness": 0.0,
+    "hue": null,
+    "n_colours": 1,
+    "dominance": 0.95,
+    "contrast": 20.82,
+    "warm_hue": 0.0,
+    "descriptiveness": 1.0
+   },
+   "main_colour": "#010101"
+  }
+ },
+ {
+  "file": "sample_77.png",
+  "industry": "Packaged food & snacks",
+  "descriptiveness": 6.0,
+  "tolerance": 0.05,
+  "expected": {
+   "scores": {
+    "approachability": {
+     "score": 5.87,
+     "score_model_B": 5.69
+    },
+    "premiumness": {
+     "score": 2.82,
+     "score_model_B": 3.11
+    },
+    "excitement": {
+     "score": 4.03,
+     "score_model_B": 3.7
+    }
+   },
+   "attributes": {
+    "roundness": 2.24,
+    "symmetry": 2.53,
+    "complexity": 3.69,
+    "lightness": 48.27,
+    "vividness": 81.13,
+    "hue": 28.7,
+    "n_colours": 4,
+    "dominance": 0.69,
+    "contrast": 4.77,
+    "warm_hue": 0.93,
+    "descriptiveness": 6.0
+   },
+   "main_colour": "#e11a36"
+  }
+ },
+ {
+  "file": "synthetic_transparent.png",
+  "industry": "Packaged food & snacks",
+  "descriptiveness": 2.0,
+  "tolerance": 0.05,
+  "expected": {
+   "scores": {
+    "approachability": {
+     "score": 6.03,
+     "score_model_B": 5.93
+    },
+    "premiumness": {
+     "score": 2.87,
+     "score_model_B": 2.47
+    },
+    "excitement": {
+     "score": 4.16,
+     "score_model_B": 3.7
+    }
+   },
+   "attributes": {
+    "roundness": 6.37,
+    "symmetry": 1.65,
+    "complexity": 1.15,
+    "lightness": 63.39,
+    "vividness": 76.61,
+    "hue": 57.36,
+    "n_colours": 2,
+    "dominance": 0.73,
+    "contrast": 2.83,
+    "warm_hue": 0.99,
+    "descriptiveness": 2.0
+   },
+   "main_colour": "#f0781e"
+  }
+ }
+]

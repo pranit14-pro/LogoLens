@@ -1,0 +1,696 @@
+Brand id,Brand name,Industry
+1,24 Hour Fitness,Fitness & sports goods
+2,24TVShow,"Entertainment titles (shows, films, games)"
+3,300 (the movie),"Entertainment titles (shows, films, games)"
+4,7UP,Beverages – non-alcoholic
+5,A and W Root Beer,Beverages – non-alcoholic
+6,ABC,Media: TV networks & publishing
+7,Abercrombie & Fitch,"Fashion, apparel & footwear"
+8,Absolut,Beverages – alcoholic
+9,Acer,"Tech, electronics & gaming hardware"
+10,Acura,Automotive
+11,Adidas,"Fashion, apparel & footwear"
+12,Advil,Health & pharma
+15,AIG,"Banking, finance & insurance"
+16,AirTran,Travel & hospitality
+17,Ajax,Household & cleaning
+18,Alamo,Travel & hospitality
+19,Alaska Air,Travel & hospitality
+20,Albertsons,Retail stores & grocery
+21,Aleve,Health & pharma
+22,Allstate,"Banking, finance & insurance"
+23,Always,Beauty & personal care
+24,Amazing Race,"Entertainment titles (shows, films, games)"
+25,Amazondotcom,Retail stores & grocery
+26,AMC Theater,Media: TV networks & publishing
+27,AMD,"Tech, electronics & gaming hardware"
+28,American Airlines,Travel & hospitality
+29,American Eagle,"Fashion, apparel & footwear"
+30,American Express,"Banking, finance & insurance"
+31,American Idol,"Entertainment titles (shows, films, games)"
+32,America's Got Talent,"Entertainment titles (shows, films, games)"
+33,America's Next Top Model,"Entertainment titles (shows, films, games)"
+34,Amtrak,Travel & hospitality
+35,Anheuser Busch,Beverages – alcoholic
+36,Ann Taylor,"Fashion, apparel & footwear"
+37,AOL,Internet & online services
+38,Apple,"Tech, electronics & gaming hardware"
+39,Applebees,Restaurants & fast food
+40,Aquafina,Beverages – non-alcoholic
+41,Arbys,Restaurants & fast food
+42,Arizona Beverage,Beverages – non-alcoholic
+43,Arm And Hammer,Household & cleaning
+44,Armani,"Fashion, apparel & footwear"
+45,Ashley Furniture,Retail stores & grocery
+46,AT&T,Telecom & cable
+47,Atlanta Braves,Sports leagues & teams
+48,Audi,Automotive
+49,Aussie Conditioner,Beauty & personal care
+50,Autozone,Automotive
+51,Aveda,Beauty & personal care
+52,AVEENO,Beauty & personal care
+53,Avis Rental Cars,Travel & hospitality
+54,AVON,Beauty & personal care
+55,AXE,Beauty & personal care
+56,Babies R Us,Retail stores & grocery
+57,Baby Phat,"Fashion, apparel & footwear"
+58,Bacardi,Beverages – alcoholic
+59,Bally Fitness,Fitness & sports goods
+60,Banana Republic,"Fashion, apparel & footwear"
+61,Band Aid,Beauty & personal care
+62,Bank of America,"Banking, finance & insurance"
+63,Banquet,Packaged food & snacks
+64,Barnes & Noble,Retail stores & grocery
+65,Bath & Body Works,Beauty & personal care
+66,Bayer,Health & pharma
+67,BB&T Bank,"Banking, finance & insurance"
+68,BBC,Media: TV networks & publishing
+69,Bed Bath & Beyond,Retail stores & grocery
+70,Behr Paint,Household & cleaning
+71,Belk,Retail stores & grocery
+72,Benadryl,Health & pharma
+73,Bertolli,Packaged food & snacks
+74,Best Buy,Retail stores & grocery
+75,Best Western,Travel & hospitality
+76,BET,Media: TV networks & publishing
+77,Betty Crocker,Packaged food & snacks
+78,Big Brother,"Entertainment titles (shows, films, games)"
+79,Big Lots,Retail stores & grocery
+80,BJs,Retail stores & grocery
+81,Black & Decker,Home appliances & tools
+82,Blackberry,"Tech, electronics & gaming hardware"
+83,Blockbuster,Retail stores & grocery
+84,Bloomingdales,Retail stores & grocery
+86,Blue Cross/Blue Shield,Health & pharma
+87,BMW,Automotive
+88,Bob Evans,Restaurants & fast food
+89,Boost Mobile,Telecom & cable
+90,Borders,Retail stores & grocery
+91,Bose,"Tech, electronics & gaming hardware"
+92,Boston Celtics,Sports leagues & teams
+93,Boston Market,Restaurants & fast food
+94,Boston Red Sox,Sports leagues & teams
+95,Breyers Ice Cream,Packaged food & snacks
+96,BrightHouse,Telecom & cable
+97,British Airways,Travel & hospitality
+98,Brother,"Tech, electronics & gaming hardware"
+99,Bud Light,Beverages – alcoholic
+100,Budget Car Rental,Travel & hospitality
+101,Budweiser,Beverages – alcoholic
+102,Buick,Automotive
+103,Burger King,Restaurants & fast food
+104,Butterball,Packaged food & snacks
+105,Cadillac,Automotive
+106,Call of Duty (the video game),"Entertainment titles (shows, films, games)"
+107,Campbell,Packaged food & snacks
+108,Canada Dry,Beverages – non-alcoholic
+109,Canon,"Tech, electronics & gaming hardware"
+110,Capital One,"Banking, finance & insurance"
+111,Captain Morgan,Beverages – alcoholic
+112,Caress,Beauty & personal care
+113,Carnival Cruise Lines,Travel & hospitality
+114,Cars (the movie),"Entertainment titles (shows, films, games)"
+115,Carters,"Fashion, apparel & footwear"
+116,Cartoon Network,Media: TV networks & publishing
+117,Cascade,Household & cleaning
+118,CBS,Media: TV networks & publishing
+119,Cellular One,Telecom & cable
+120,Chanel,"Fashion, apparel & footwear"
+121,Charles Schwab,"Banking, finance & insurance"
+122,Charmin,Beauty & personal care
+123,Charter Communications,Telecom & cable
+124,Cheer,Household & cleaning
+125,Cheerios,Packaged food & snacks
+126,Cheesecake Factory,Restaurants & fast food
+127,Cheetos,Packaged food & snacks
+128,Cherry Coke,Beverages – non-alcoholic
+129,Chevrolet,Automotive
+130,Chicago Cubs,Sports leagues & teams
+131,Chick-Fil-A,Restaurants & fast food
+132,Chicos,"Fashion, apparel & footwear"
+133,Children's Place,"Fashion, apparel & footwear"
+134,Chilis,Restaurants & fast food
+135,Chipotle,Restaurants & fast food
+136,Chrysler,Automotive
+137,Cigna,Health & pharma
+138,Circuit City,Retail stores & grocery
+139,Citibank,"Banking, finance & insurance"
+140,Citizens Bank,"Banking, finance & insurance"
+141,Claires,"Fashion, apparel & footwear"
+142,Clairol,Beauty & personal care
+143,Claritin,Health & pharma
+144,Clean & Clear,Beauty & personal care
+145,Clinique,Beauty & personal care
+146,Clorox,Household & cleaning
+147,Closer,"Entertainment titles (shows, films, games)"
+148,CNBC,Media: TV networks & publishing
+149,CNN,Media: TV networks & publishing
+150,Coach,"Fashion, apparel & footwear"
+151,Coca-Cola,Beverages – non-alcoholic
+152,Coca-Cola Diet,Beverages – non-alcoholic
+153,Coca-Cola Zero,Beverages – non-alcoholic
+154,Colgate,Beauty & personal care
+155,Comcast,Telecom & cable
+156,Comedy Central,Media: TV networks & publishing
+157,Comfort Inn,Travel & hospitality
+158,Compaq,"Tech, electronics & gaming hardware"
+159,Continental Airlines,Travel & hospitality
+160,Converse,"Fashion, apparel & footwear"
+161,Coors,Beverages – alcoholic
+162,Coors Light,Beverages – alcoholic
+163,Corona,Beverages – alcoholic
+164,Corvette,Automotive
+165,Costco,Retail stores & grocery
+166,CoverGirl,Beauty & personal care
+167,Cox,Telecom & cable
+168,Cracker Barrel,Restaurants & fast food
+169,Creative Labs,"Tech, electronics & gaming hardware"
+170,Crest,Beauty & personal care
+171,Cricket,Telecom & cable
+172,Criminal Minds,"Entertainment titles (shows, films, games)"
+173,Crystal Light,Beverages – non-alcoholic
+174,CSI,"Entertainment titles (shows, films, games)"
+175,Curves,Fitness & sports goods
+176,CVS,Retail stores & grocery
+177,Dairy Queen,Restaurants & fast food
+178,Dancing with the Stars,"Entertainment titles (shows, films, games)"
+179,Dannon,Packaged food & snacks
+180,Dasani Water,Beverages – non-alcoholic
+181,Dawn,Household & cleaning
+182,Days Inn,Travel & hospitality
+183,Deal or No Deal,"Entertainment titles (shows, films, games)"
+184,Degree,Beauty & personal care
+185,Del Monte,Packaged food & snacks
+186,Dell,"Tech, electronics & gaming hardware"
+187,Delta Airlines,Travel & hospitality
+188,Dennys,Restaurants & fast food
+189,Desperate Housewives,"Entertainment titles (shows, films, games)"
+190,Dial Soap,Beauty & personal care
+191,Dick's Sports,Retail stores & grocery
+192,Diet Mountain Dew,Beverages – non-alcoholic
+193,Diet Pepsi,Beverages – non-alcoholic
+194,Digiorno,Packaged food & snacks
+195,Dillards,Retail stores & grocery
+196,DirectTV,Telecom & cable
+197,Discover Card,"Banking, finance & insurance"
+198,Discovery Channel,Media: TV networks & publishing
+199,Dish Network,Telecom & cable
+200,Disney,Media: TV networks & publishing
+201,Dodge,Automotive
+202,Dolce & Gabbana,"Fashion, apparel & footwear"
+203,Dole,Packaged food & snacks
+204,Dominos Pizza,Restaurants & fast food
+205,Doritos,Packaged food & snacks
+206,Dove (Personal Care),Beauty & personal care
+207,Dow Jones,"Banking, finance & insurance"
+208,Downy,Household & cleaning
+209,Dr Pepper,Beverages – non-alcoholic
+210,Dr Pepper Diet,Beverages – non-alcoholic
+211,Dunkin Donuts,Restaurants & fast food
+212,E!,Media: TV networks & publishing
+213,Ebay,Retail stores & grocery
+214,Eddie Bauer,"Fashion, apparel & footwear"
+215,Edward Jones,"Banking, finance & insurance"
+216,emachines,"Tech, electronics & gaming hardware"
+217,Enfamil,Packaged food & snacks
+218,Enterprise Car Rental,Travel & hospitality
+219,Epson,"Tech, electronics & gaming hardware"
+220,ER,"Entertainment titles (shows, films, games)"
+221,ESPN,Media: TV networks & publishing
+222,Estee Lauder,Beauty & personal care
+223,Etrade,"Banking, finance & insurance"
+224,Everybody Loves Raymond,"Entertainment titles (shows, films, games)"
+225,Excedrin,Health & pharma
+226,Expedia,Travel & hospitality
+227,ExxonMobil,Other
+228,FaceBook,Internet & online services
+229,Family Guy,"Entertainment titles (shows, films, games)"
+230,Fanta,Beverages – non-alcoholic
+231,Febreze,Household & cleaning
+232,Ferrari,Automotive
+233,Fidelity Investments,"Banking, finance & insurance"
+234,Fifth Third Bank,"Banking, finance & insurance"
+235,Firestone,Automotive
+236,Fisher Price,Toys & kids
+237,Folgers Coffee,Beverages – non-alcoholic
+238,Food Network,Media: TV networks & publishing
+239,Foot Locker,"Fashion, apparel & footwear"
+240,Ford,Automotive
+241,Forever 21,"Fashion, apparel & footwear"
+242,Fox,Media: TV networks & publishing
+243,Fox News,Media: TV networks & publishing
+244,Fred Meyer,Retail stores & grocery
+245,Fresca,Beverages – non-alcoholic
+246,Friends,"Entertainment titles (shows, films, games)"
+247,Fringe (TV Show),"Entertainment titles (shows, films, games)"
+248,Frito Lay,Packaged food & snacks
+249,Frontier Airlines,Travel & hospitality
+250,Fuji,"Tech, electronics & gaming hardware"
+251,Gain,Household & cleaning
+252,GAP,"Fashion, apparel & footwear"
+253,GAP Baby,"Fashion, apparel & footwear"
+254,Garmin,"Tech, electronics & gaming hardware"
+255,Garnier Fructis,Beauty & personal care
+256,Gateway Computer,"Tech, electronics & gaming hardware"
+257,Gatorade,Beverages – non-alcoholic
+258,GE,"Tech, electronics & gaming hardware"
+259,GEICO,"Banking, finance & insurance"
+260,General Hospital,"Entertainment titles (shows, films, games)"
+261,General Mills,Packaged food & snacks
+262,Gerber,Packaged food & snacks
+263,Giant Eagle,Retail stores & grocery
+264,Giant Food,Retail stores & grocery
+265,Gillette,Beauty & personal care
+266,GM,Automotive
+267,GMC,Automotive
+268,GNC,Retail stores & grocery
+269,Good Year Tires,Automotive
+270,Google,Internet & online services
+271,Gossip Girls,"Entertainment titles (shows, films, games)"
+272,Graco,Toys & kids
+273,Grand Theft Auto (the video game),"Entertainment titles (shows, films, games)"
+274,Great Value,Packaged food & snacks
+275,Grey Goose,Beverages – alcoholic
+276,Greys Anatomy,"Entertainment titles (shows, films, games)"
+277,Gucci,"Fashion, apparel & footwear"
+278,Guinness,Beverages – alcoholic
+279,Guitar Hero (the video game),"Entertainment titles (shows, films, games)"
+280,Gymboree,"Fashion, apparel & footwear"
+281,H&M,"Fashion, apparel & footwear"
+282,H&R Block,"Banking, finance & insurance"
+283,Hallmark,Media: TV networks & publishing
+284,Halo (the video game),"Entertainment titles (shows, films, games)"
+285,Hampton Inn,Travel & hospitality
+286,Hancock (the movie),"Entertainment titles (shows, films, games)"
+287,Harley Davidson,Automotive
+288,Harry Potter,"Entertainment titles (shows, films, games)"
+289,HBO,Media: TV networks & publishing
+290,Head & Shoulders,Beauty & personal care
+291,Healthy Choice,Packaged food & snacks
+292,HEB Grocery,Retail stores & grocery
+293,Heineken,Beverages – alcoholic
+294,Heinz,Packaged food & snacks
+295,Hells Kitchen,"Entertainment titles (shows, films, games)"
+296,Herbal Essence,Beauty & personal care
+297,Heroes (TV show),"Entertainment titles (shows, films, games)"
+298,Hershey,Packaged food & snacks
+299,Hertz,Travel & hospitality
+300,Hilton,Travel & hospitality
+301,Holiday Inn,Travel & hospitality
+302,Hollister,"Fashion, apparel & footwear"
+303,Home Depot,Retail stores & grocery
+304,Honda,Automotive
+305,Hoover,Home appliances & tools
+306,Hostess,Packaged food & snacks
+307,Hot Topic,"Fashion, apparel & footwear"
+308,Hot/Lean Pockets,Packaged food & snacks
+309,House (TV Show),"Entertainment titles (shows, films, games)"
+310,HP,"Tech, electronics & gaming hardware"
+311,HSBC,"Banking, finance & insurance"
+312,Huggies,Beauty & personal care
+313,Humana Healthcare,Health & pharma
+314,Hunts,Packaged food & snacks
+315,Hyatt,Travel & hospitality
+316,Hyundai,Automotive
+317,I am Legend (the movie),"Entertainment titles (shows, films, games)"
+318,IBM,"Tech, electronics & gaming hardware"
+319,Ibuprofen,Health & pharma
+320,Ihop,Restaurants & fast food
+321,Ikea,Retail stores & grocery
+322,Incredible Hulk (the movie),"Entertainment titles (shows, films, games)"
+323,Indiana Jones (the movie),"Entertainment titles (shows, films, games)"
+324,Infiniti,Automotive
+325,ING Direct,"Banking, finance & insurance"
+326,Intel,"Tech, electronics & gaming hardware"
+327,iPhone,"Tech, electronics & gaming hardware"
+328,iPod,"Tech, electronics & gaming hardware"
+329,Irish Spring,Beauty & personal care
+330,Iron Man (the movie),"Entertainment titles (shows, films, games)"
+331,itunes,Internet & online services
+332,Ivory,Beauty & personal care
+333,Jack Daniels,Beverages – alcoholic
+334,Jack in the Box,Restaurants & fast food
+335,Jaguar,Automotive
+336,JC Penney,Retail stores & grocery
+337,JCrew,"Fashion, apparel & footwear"
+338,Jeep,Automotive
+339,Jello,Packaged food & snacks
+340,Jeopardy,"Entertainment titles (shows, films, games)"
+341,Jergens,Beauty & personal care
+342,Jet Blue,Travel & hospitality
+343,Jiffy Lube,Automotive
+344,JoAnn Fabrics,Retail stores & grocery
+345,Johnson & Johnson,Beauty & personal care
+346,Jose Cuervo,Beverages – alcoholic
+347,JP Morgan Chase,"Banking, finance & insurance"
+348,Juicy Juice,Beverages – non-alcoholic
+349,Juno (the movie),"Entertainment titles (shows, films, games)"
+350,Kaiser Permanente,Health & pharma
+351,Kelloggs,Packaged food & snacks
+352,Kenmore,Home appliances & tools
+353,KFC,Restaurants & fast food
+354,Kia,Automotive
+355,Kitchen Aid,Home appliances & tools
+356,Kleenex,Beauty & personal care
+357,Kmart,Retail stores & grocery
+358,Kodak,"Tech, electronics & gaming hardware"
+359,Kohls,Retail stores & grocery
+360,KoolAid,Beverages – non-alcoholic
+361,Kotex,Beauty & personal care
+362,Kraft,Packaged food & snacks
+363,Kroger,Retail stores & grocery
+364,LA Lakers,Sports leagues & teams
+365,Lamborghini,Automotive
+366,Lancome,Beauty & personal care
+367,Land Rover/Range Rover,Automotive
+368,Lane Bryant,"Fashion, apparel & footwear"
+369,Law And Order,"Entertainment titles (shows, films, games)"
+370,Lays Chips,Packaged food & snacks
+371,La-Z-Boy,Home appliances & tools
+372,Lean Cuisine,Packaged food & snacks
+373,LeapFrog,Toys & kids
+374,Lego,Toys & kids
+375,Levis,"Fashion, apparel & footwear"
+376,Lexmark,"Tech, electronics & gaming hardware"
+377,Lexus,Automotive
+378,LG,"Tech, electronics & gaming hardware"
+379,Lifetime Television,Media: TV networks & publishing
+380,Lincoln,Automotive
+381,Lipitor,Health & pharma
+382,Lipton,Beverages – non-alcoholic
+383,Listerine,Beauty & personal care
+384,Little Tikes,Toys & kids
+385,Long John Silvers,Restaurants & fast food
+386,Loreal,Beauty & personal care
+387,Lost,"Entertainment titles (shows, films, games)"
+388,Louis Vuitton,"Fashion, apparel & footwear"
+389,Lowes,Retail stores & grocery
+390,Luvs,Beauty & personal care
+391,Lysol,Household & cleaning
+392,M&M,Packaged food & snacks
+393,Macys,Retail stores & grocery
+394,Marie Callender,Packaged food & snacks
+395,Marriott,Travel & hospitality
+396,Marshalls,Retail stores & grocery
+397,Mary Kay,Beauty & personal care
+398,Mastercard,"Banking, finance & insurance"
+399,Mattel,Toys & kids
+400,Maxwell House,Beverages – non-alcoholic
+401,Maybelline,Beauty & personal care
+402,Maytag,Home appliances & tools
+403,Mazda,Automotive
+404,McDonalds,Restaurants & fast food
+405,Medicare/Medicaid,Health & pharma
+406,Meijer,Retail stores & grocery
+407,Menards,Retail stores & grocery
+408,Mercedes Benz,Automotive
+409,Merck,Health & pharma
+410,Mercury,Automotive
+411,Merrill Lynch,"Banking, finance & insurance"
+412,MetLife,"Banking, finance & insurance"
+413,Michelob,Beverages – alcoholic
+414,Microsoft,"Tech, electronics & gaming hardware"
+415,Mikes Hard Lemonade,Beverages – alcoholic
+416,Miller Brewing,Beverages – alcoholic
+417,Miller Lite,Beverages – alcoholic
+418,Mini Cooper,Automotive
+419,Minute Maid,Beverages – non-alcoholic
+420,Mitsubishi,Automotive
+421,MLB (Major Baseball League),Sports leagues & teams
+422,Money Magazine,Media: TV networks & publishing
+423,Monster Energy Drink,Beverages – non-alcoholic
+424,Morgan Stanley/Dean Witter,"Banking, finance & insurance"
+425,Motorola,"Tech, electronics & gaming hardware"
+426,Motorola Razr,"Tech, electronics & gaming hardware"
+427,Motrin,Health & pharma
+428,Mountain Dew,Beverages – non-alcoholic
+429,Mr Clean,Household & cleaning
+430,MSN,Internet & online services
+431,MSNBC,Media: TV networks & publishing
+432,MTV,Media: TV networks & publishing
+433,Mug Root Beer,Beverages – non-alcoholic
+434,MySpace.com,Internet & online services
+435,Nabisco,Packaged food & snacks
+436,Napa,Automotive
+437,NASCAR,Sports leagues & teams
+438,National City Bank,"Banking, finance & insurance"
+439,NBA,Sports leagues & teams
+440,NBC,Media: TV networks & publishing
+441,NCAA,Sports leagues & teams
+442,NCIS,"Entertainment titles (shows, films, games)"
+443,Nestea,Beverages – non-alcoholic
+444,Nestle,Packaged food & snacks
+445,NetFlix,Internet & online services
+446,Neutrogena,Beauty & personal care
+447,New Balance,"Fashion, apparel & footwear"
+448,New England Patriots,Sports leagues & teams
+449,NFL (National Football League),Sports leagues & teams
+450,NHL (National Hockey League),Sports leagues & teams
+451,Nickelodeon,Media: TV networks & publishing
+452,Nike,"Fashion, apparel & footwear"
+453,Nikon,"Tech, electronics & gaming hardware"
+454,Nintendo,"Tech, electronics & gaming hardware"
+455,Nintendo DS/DSLite,"Tech, electronics & gaming hardware"
+456,Nissan,Automotive
+457,Nivea,Beauty & personal care
+458,Nokia,"Tech, electronics & gaming hardware"
+459,Nordstrom,Retail stores & grocery
+460,Norton/Symantec,"Tech, electronics & gaming hardware"
+461,Noxzema,Beauty & personal care
+462,NY Giants,Sports leagues & teams
+463,NY Mets,Sports leagues & teams
+464,NY Times,Media: TV networks & publishing
+465,NY Yankees,Sports leagues & teams
+466,Ocean Spray,Beverages – non-alcoholic
+467,Office Depot,Retail stores & grocery
+468,Oil of Olay,Beauty & personal care
+469,Old Navy,"Fashion, apparel & footwear"
+470,Old Spice,Beauty & personal care
+471,Olive Garden,Restaurants & fast food
+472,One Tree Hill,"Entertainment titles (shows, films, games)"
+473,Oprah,Media: TV networks & publishing
+474,Orbitz,Travel & hospitality
+475,Oreos,Packaged food & snacks
+476,Oscar Mayer,Packaged food & snacks
+477,OshKosh,"Fashion, apparel & footwear"
+478,Outback Steakhouse,Restaurants & fast food
+479,Overstock.com,Retail stores & grocery
+480,Oxy Clean,Household & cleaning
+481,P&G,Household & cleaning
+482,Pac Sun (Pacific Sunwear),"Fashion, apparel & footwear"
+483,Palm/Treo,"Tech, electronics & gaming hardware"
+484,Palmolive,Household & cleaning
+485,Pampers,Beauty & personal care
+486,Panasonic,"Tech, electronics & gaming hardware"
+487,Panda Express,Restaurants & fast food
+488,Panera,Restaurants & fast food
+489,Pantene,Beauty & personal care
+490,Papa Johns,Restaurants & fast food
+491,Pathmark,Retail stores & grocery
+492,Patron Tequila,Beverages – alcoholic
+493,PayLess,"Fashion, apparel & footwear"
+494,PBS,Media: TV networks & publishing
+495,People Magazine,Media: TV networks & publishing
+496,Pep Boys,Automotive
+497,Pepsi,Beverages – non-alcoholic
+498,Perdue Chicken,Packaged food & snacks
+499,Pet Smart,Retail stores & grocery
+500,PF Chang,Restaurants & fast food
+501,Pfizer,Health & pharma
+502,Phillips Magnavox,"Tech, electronics & gaming hardware"
+503,Pier 1 Imports,Retail stores & grocery
+504,Pillsbury,Packaged food & snacks
+505,Pine Sol,Household & cleaning
+506,Pioneer,"Tech, electronics & gaming hardware"
+507,Pirates of the caribbean (the movie),"Entertainment titles (shows, films, games)"
+508,Pittsburgh Steelers,Sports leagues & teams
+509,Pizza Hut,Restaurants & fast food
+510,Playskool,Toys & kids
+511,PlayStation 2,"Tech, electronics & gaming hardware"
+512,PlayStation 3,"Tech, electronics & gaming hardware"
+513,Playtex,Beauty & personal care
+514,Pledge,Household & cleaning
+515,Poland Spring,Beverages – non-alcoholic
+516,Polo,"Fashion, apparel & footwear"
+517,Pontiac,Automotive
+518,Popeyes,Restaurants & fast food
+519,Porsche,Automotive
+520,Post Cereal,Packaged food & snacks
+521,Pottery Barn,Retail stores & grocery
+522,Powerade,Beverages – non-alcoholic
+523,Prada,"Fashion, apparel & footwear"
+524,Prego,Packaged food & snacks
+525,Priceline.com,Travel & hospitality
+526,Prilosec,Health & pharma
+527,Princess Cruises,Travel & hospitality
+528,Prison Break,"Entertainment titles (shows, films, games)"
+529,ProActiv,Beauty & personal care
+530,Propel Fitness Water,Beverages – non-alcoholic
+531,Prudential,"Banking, finance & insurance"
+532,PSP,"Tech, electronics & gaming hardware"
+533,Publix,Retail stores & grocery
+534,Purex,Household & cleaning
+535,Purina,Other
+536,Quaker Oats,Packaged food & snacks
+537,Quiznos,Restaurants & fast food
+538,Qwest,Telecom & cable
+539,Radio Shack,Retail stores & grocery
+540,Ragu,Packaged food & snacks
+541,Ralph Lauren,"Fashion, apparel & footwear"
+542,Ralphs Grocery,Retail stores & grocery
+543,RCA,"Tech, electronics & gaming hardware"
+544,Red Bull,Beverages – non-alcoholic
+545,Red Lobster,Restaurants & fast food
+546,Red Robin,Restaurants & fast food
+547,Reebok,"Fashion, apparel & footwear"
+548,Regions Bank,"Banking, finance & insurance"
+549,Revlon,Beauty & personal care
+550,Rite Aid,Retail stores & grocery
+551,Road Runner,Telecom & cable
+552,Romanos Macaroni Grill,Restaurants & fast food
+553,Ross,Retail stores & grocery
+554,Royal Caribbean Cruises,Travel & hospitality
+555,Ruby Tuesday,Restaurants & fast food
+556,Saab,Automotive
+557,Safeway,Retail stores & grocery
+558,Sam Adams,Beverages – alcoholic
+559,Sams Club,Retail stores & grocery
+560,Samsung,"Tech, electronics & gaming hardware"
+561,SanDisk,"Tech, electronics & gaming hardware"
+562,Sanyo,"Tech, electronics & gaming hardware"
+563,Sara Lee,Packaged food & snacks
+564,1Scott Tissue,Beauty & personal care
+565,1Scottrade,"Banking, finance & insurance"
+566,Scrubs,"Entertainment titles (shows, films, games)"
+567,SEARS,Retail stores & grocery
+568,Secret,Beauty & personal care
+569,Sephora,Beauty & personal care
+570,Sex and the City (the movie),"Entertainment titles (shows, films, games)"
+571,Sharp,"Tech, electronics & gaming hardware"
+572,Shaw's Supermarket,Retail stores & grocery
+573,Sheraton Hotels,Travel & hospitality
+574,Shop Rite,Retail stores & grocery
+575,Shrek (the movie),"Entertainment titles (shows, films, games)"
+576,Sidekick,"Tech, electronics & gaming hardware"
+577,Sierra Mist,Beverages – non-alcoholic
+578,Simpsons,"Entertainment titles (shows, films, games)"
+579,Sirius,Telecom & cable
+580,Slim Fast,Packaged food & snacks
+581,Smallville,"Entertainment titles (shows, films, games)"
+582,Smirnoff,Beverages – alcoholic
+583,Smith Barney,"Banking, finance & insurance"
+584,Snapple,Beverages – non-alcoholic
+585,Snickers,Packaged food & snacks
+586,So You Think You Can Dance (the movie),"Entertainment titles (shows, films, games)"
+587,Sobe,Beverages – non-alcoholic
+588,Sonic,Restaurants & fast food
+589,Sony,"Tech, electronics & gaming hardware"
+590,Sony PlayStation,"Tech, electronics & gaming hardware"
+591,Sopranos,"Entertainment titles (shows, films, games)"
+592,South Park,"Entertainment titles (shows, films, games)"
+593,Southwest Airlines,Travel & hospitality
+594,Spiderman,"Entertainment titles (shows, films, games)"
+595,Spirit Airlines,Travel & hospitality
+596,Sponge Bob Square Pants,"Entertainment titles (shows, films, games)"
+597,Sprint,Telecom & cable
+598,Sprite,Beverages – non-alcoholic
+599,St. Ives,Beauty & personal care
+600,Staples,Retail stores & grocery
+601,Star Trek (the movie),"Entertainment titles (shows, films, games)"
+602,Starbucks,Restaurants & fast food
+603,State Farm,"Banking, finance & insurance"
+604,Stouffers,Packaged food & snacks
+605,Suave,Beauty & personal care
+606,Subaru,Automotive
+607,Subway,Restaurants & fast food
+608,Sunkist,Beverages – non-alcoholic
+609,Sunny Delight,Beverages – non-alcoholic
+610,SunTrust,"Banking, finance & insurance"
+611,Super Mario Brothers (the video game),"Entertainment titles (shows, films, games)"
+612,Survivor,"Entertainment titles (shows, films, games)"
+613,Suzuki,Automotive
+614,Swansons,Packaged food & snacks
+615,Swiffer,Household & cleaning
+616,Taco Bell,Restaurants & fast food
+617,Tampax,Beauty & personal care
+618,Target,Retail stores & grocery
+619,TD Ameritrade,"Banking, finance & insurance"
+620,Texas Roadhouse,Restaurants & fast food
+621,TGI Fridays,Restaurants & fast food
+622,The Dark Knight (the movie),"Entertainment titles (shows, films, games)"
+623,The Office,"Entertainment titles (shows, films, games)"
+624,Tide,Household & cleaning
+625,Time Warner,Telecom & cable
+626,Tivo,"Tech, electronics & gaming hardware"
+627,TJ Maxx,Retail stores & grocery
+628,TMobile,Telecom & cable
+629,TNT,Media: TV networks & publishing
+630,Tommy Hilfiger,"Fashion, apparel & footwear"
+631,Toshiba,"Tech, electronics & gaming hardware"
+632,Tostitos,Packaged food & snacks
+633,Toyota,Automotive
+634,Toyota Scion,Automotive
+635,Toys R Us,Retail stores & grocery
+636,Tracfone,Telecom & cable
+637,Trader Joes,Retail stores & grocery
+638,Transformers: Revenge of the Fallen (the movie),"Entertainment titles (shows, films, games)"
+639,Travelocity,Travel & hospitality
+640,Tresemme,Beauty & personal care
+641,Tropicana,Beverages – non-alcoholic
+642,TRowe Price,"Banking, finance & insurance"
+643,Twilight (the movie),"Entertainment titles (shows, films, games)"
+644,Two and a Half Men,"Entertainment titles (shows, films, games)"
+645,Tylenol,Health & pharma
+646,Tyson,Packaged food & snacks
+647,Ugly Betty,"Entertainment titles (shows, films, games)"
+648,Under Armour,"Fashion, apparel & footwear"
+649,United Airlines,Travel & hospitality
+650,United Health,Health & pharma
+651,Universal Studios,Media: TV networks & publishing
+652,US Air,Travel & hospitality
+653,US Bank,"Banking, finance & insurance"
+654,US Cellular,Telecom & cable
+655,USAA,"Banking, finance & insurance"
+656,V-8 Juice,Beverages – non-alcoholic
+657,Vanguard,"Banking, finance & insurance"
+658,Vault Energy Drink,Beverages – non-alcoholic
+659,Velveeta,Packaged food & snacks
+660,Verizon,Telecom & cable
+661,Vh1,Media: TV networks & publishing
+662,Victorias Secret,"Fashion, apparel & footwear"
+663,Virgin Mobile,Telecom & cable
+664,VISA,"Banking, finance & insurance"
+665,Vitamin Water,Beverages – non-alcoholic
+666,Volkswagen,Automotive
+667,Volvo,Automotive
+668,Vonage,Telecom & cable
+669,Vons,Retail stores & grocery
+670,Wachovia,"Banking, finance & insurance"
+671,Walgreens,Retail stores & grocery
+672,Wall Street Journal,Media: TV networks & publishing
+673,Wall-E (the movie),"Entertainment titles (shows, films, games)"
+674,Walmart,Retail stores & grocery
+675,Wegmans,Retail stores & grocery
+676,Weight watchers,Fitness & sports goods
+677,Welch,Beverages – non-alcoholic
+678,Wells Fargo,"Banking, finance & insurance"
+679,Wendys,Restaurants & fast food
+680,Wheel of Fortune,"Entertainment titles (shows, films, games)"
+681,Whirlpool,Home appliances & tools
+682,White Castle,Restaurants & fast food
+683,Whole Foods,Retail stores & grocery
+684,Wii,"Tech, electronics & gaming hardware"
+685,Wii Fit,"Tech, electronics & gaming hardware"
+686,Wilson,Fitness & sports goods
+687,Windex,Household & cleaning
+688,Winn Dixie,Retail stores & grocery
+689,WWE,Sports leagues & teams
+690,Xbox,"Tech, electronics & gaming hardware"
+691,Xbox 360,"Tech, electronics & gaming hardware"
+692,Yahoo,Internet & online services
+693,Yamaha,"Tech, electronics & gaming hardware"
+694,YMCA,Fitness & sports goods
+695,Yoplait,Packaged food & snacks
+696,You Tube,Internet & online services
+697,Zest,Beauty & personal care
+698,Zune,"Tech, electronics & gaming hardware"

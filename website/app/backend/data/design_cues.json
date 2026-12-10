@@ -1,0 +1,43 @@
+{
+ "_note": "Design cues detected by the vision model. These are explanations only and never change any score. Wording reflects how strong the evidence is: tested in our survey, seen in a few survey logos, or from the wider literature.",
+ "gold_or_metallic": {
+  "label": "Gold or metallic colour",
+  "reads_as": "premium",
+  "text": "Gold and metallic accents often read as luxury. In our survey, both gold logos were rated well above average on premium by people. Only two survey logos had gold, so treat this as an indication."
+ },
+ "serif_lettering": {
+  "label": "Serif lettering",
+  "reads_as": "premium",
+  "text": "Serif type suggests heritage and refinement. In our survey, all three serif logos were among the most premium as rated by people."
+ },
+ "script_lettering": {
+  "label": "Script or hand-drawn lettering",
+  "reads_as": "approachable and lively",
+  "text": "Flowing script can feel personal and lively. In our survey this pattern was not strong enough to confirm, so treat it as an indication."
+ },
+ "picture_or_mascot": {
+  "label": "Picture or mascot",
+  "reads_as": "approachable",
+  "text": "A picture or character can make a logo feel friendlier. In our survey, logos with a picture leaned more approachable and slightly calmer, though not by a confirmed margin."
+ },
+ "black_and_white_only": {
+  "label": "Black and white only",
+  "reads_as": "restrained, less warm",
+  "text": "Monochrome logos tend to read as restrained and formal. In our survey they were rated somewhat less approachable, though not by a confirmed margin."
+ },
+ "badge_or_seal": {
+  "label": "Badge, seal or emblem",
+  "reads_as": "heritage",
+  "text": "Badges and seals suggest tradition and established quality. Our survey had too few such logos to test this on its own."
+ },
+ "founding_year": {
+  "label": "Founding year shown",
+  "reads_as": "heritage",
+  "text": "A visible founding year signals heritage, which can support a premium reading. Our survey had too few such logos to test this on its own."
+ },
+ "warm_main_colour": {
+  "label": "Warm main colour (red, orange, yellow)",
+  "reads_as": "approachable",
+  "text": "Warm colours (red, orange, yellow) made logos look more approachable in our survey, and this held among the human respondents as well."
+ }
+}

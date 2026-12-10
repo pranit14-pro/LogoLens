@@ -1,0 +1,876 @@
+[
+ {
+  "persona_id": "SP042",
+  "birth_month": "September",
+  "version": 1,
+  "ratings": {
+   "L01": [
+    3,
+    5,
+    2
+   ],
+   "L02": [
+    4,
+    3,
+    5
+   ],
+   "L03": [
+    4,
+    4,
+    3
+   ],
+   "L04": [
+    3,
+    6,
+    3
+   ],
+   "L05": [
+    5,
+    2,
+    3
+   ],
+   "L06": [
+    5,
+    4,
+    5
+   ],
+   "L07": [
+    5,
+    3,
+    3
+   ],
+   "L08": [
+    5,
+    2,
+    4
+   ],
+   "L09": [
+    5,
+    3,
+    4
+   ],
+   "L10": [
+    4,
+    2,
+    5
+   ],
+   "L11": [
+    4,
+    6,
+    2
+   ],
+   "L12": [
+    3,
+    5,
+    2
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "Colgate",
+   "Coca-Cola Zero",
+   "Quaker Oats"
+  ],
+  "reasons": {
+   "L01": "Intricate seal, looks like an expensive organic brand. Bit serious.",
+   "L02": "Fun bee-like shape, sporty, not luxurious.",
+   "L03": "Old-fashioned drawing, says premium but looks a bit quirky.",
+   "L04": "Black and gold, very classy chocolate box feel.",
+   "L05": "Name itself says cheap. Friendly orange though.",
+   "L06": "Classic script on black, feels bold.",
+   "L07": "Friendly old man, very everyday breakfast.",
+   "L08": "Familiar red box, basic everyday product.",
+   "L09": "Cute orange heart, cheerful.",
+   "L10": "Loud and busy, like a cheap chips packet.",
+   "L11": "Elegant soft teal, looks like a spa brand.",
+   "L12": "Classic and refined, a bit stiff."
+  }
+ },
+ {
+  "persona_id": "SP044",
+  "birth_month": "September",
+  "version": 1,
+  "ratings": {
+   "L01": [
+    5,
+    5,
+    5
+   ],
+   "L02": [
+    5,
+    5,
+    5
+   ],
+   "L03": [
+    5,
+    5,
+    5
+   ],
+   "L04": [
+    5,
+    5,
+    5
+   ],
+   "L05": [
+    5,
+    5,
+    5
+   ],
+   "L06": [
+    5,
+    5,
+    5
+   ],
+   "L07": [
+    5,
+    5,
+    5
+   ],
+   "L08": [
+    5,
+    5,
+    5
+   ],
+   "L09": [
+    5,
+    5,
+    5
+   ],
+   "L10": [
+    5,
+    5,
+    5
+   ],
+   "L11": [
+    5,
+    5,
+    5
+   ],
+   "L12": [
+    5,
+    5,
+    5
+   ]
+  },
+  "attention_row": 5,
+  "brands_known": [
+   "Colgate",
+   "Coca-Cola Zero",
+   "Quaker Oats",
+   "hummel"
+  ],
+  "reasons": {
+   "L01": "rushed",
+   "L02": "rushed",
+   "L03": "rushed",
+   "L04": "rushed",
+   "L05": "rushed",
+   "L06": "rushed",
+   "L07": "rushed",
+   "L08": "rushed",
+   "L09": "rushed",
+   "L10": "rushed",
+   "L11": "rushed",
+   "L12": "rushed"
+  }
+ },
+ {
+  "persona_id": "SP045",
+  "birth_month": "November",
+  "version": 1,
+  "ratings": {
+   "L01": [
+    3,
+    4,
+    3
+   ],
+   "L02": [
+    5,
+    3,
+    4
+   ],
+   "L03": [
+    4,
+    4,
+    3
+   ],
+   "L04": [
+    3,
+    6,
+    3
+   ],
+   "L05": [
+    5,
+    2,
+    4
+   ],
+   "L06": [
+    5,
+    4,
+    5
+   ],
+   "L07": [
+    6,
+    3,
+    3
+   ],
+   "L08": [
+    6,
+    3,
+    4
+   ],
+   "L09": [
+    5,
+    3,
+    5
+   ],
+   "L10": [
+    4,
+    2,
+    6
+   ],
+   "L11": [
+    4,
+    5,
+    2
+   ],
+   "L12": [
+    3,
+    5,
+    2
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "Colgate",
+   "Coca-Cola Zero",
+   "Quaker Oats"
+  ],
+  "reasons": {
+   "L01": "Too much detail, looks like a stamp.",
+   "L02": "Looks like a bee, cute and sporty.",
+   "L03": "Miner man drawing is odd, but nice old feel.",
+   "L04": "Black and gold, like fancy chocolate abroad.",
+   "L05": "Bright orange, simple, cheap shoe shop.",
+   "L06": "Coke is Coke, black looks cool.",
+   "L07": "Smiling uncle, homely breakfast.",
+   "L08": "Seen it all my life, feels trustworthy.",
+   "L09": "Orange heart and leaves, fresh and happy.",
+   "L10": "Very loud, like masala chips, fun.",
+   "L11": "Calm blue, looks like expensive skincare.",
+   "L12": "Old classic English style, dog is nice."
+  }
+ },
+ {
+  "persona_id": "SP049",
+  "birth_month": "March",
+  "version": 1,
+  "ratings": {
+   "L01": [
+    3,
+    5,
+    3
+   ],
+   "L02": [
+    4,
+    3,
+    5
+   ],
+   "L03": [
+    4,
+    4,
+    3
+   ],
+   "L04": [
+    3,
+    5,
+    3
+   ],
+   "L05": [
+    4,
+    3,
+    4
+   ],
+   "L06": [
+    4,
+    4,
+    5
+   ],
+   "L07": [
+    5,
+    3,
+    3
+   ],
+   "L08": [
+    5,
+    3,
+    4
+   ],
+   "L09": [
+    5,
+    3,
+    4
+   ],
+   "L10": [
+    4,
+    3,
+    5
+   ],
+   "L11": [
+    4,
+    5,
+    3
+   ],
+   "L12": [
+    3,
+    5,
+    3
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "Colgate",
+   "Coca-Cola Zero",
+   "Quaker Oats"
+  ],
+  "reasons": {
+   "L01": "Detailed seal, looks authentic and pricey.",
+   "L02": "Sporty and bold, fine.",
+   "L03": "Old drawing, average.",
+   "L04": "Black and gold looks rich.",
+   "L05": "Ordinary discount store type.",
+   "L06": "Bold red on black, good.",
+   "L07": "Friendly but old fashioned.",
+   "L08": "Common household logo.",
+   "L09": "Cheerful colours, okay.",
+   "L10": "Too loud, local snack feel.",
+   "L11": "Elegant, calm, foreign brand.",
+   "L12": "Classy, formal menswear."
+  }
+ },
+ {
+  "persona_id": "SP051",
+  "birth_month": "July",
+  "version": 1,
+  "ratings": {
+   "L01": [
+    3,
+    4,
+    3
+   ],
+   "L02": [
+    5,
+    3,
+    5
+   ],
+   "L03": [
+    4,
+    3,
+    4
+   ],
+   "L04": [
+    3,
+    5,
+    3
+   ],
+   "L05": [
+    5,
+    2,
+    4
+   ],
+   "L06": [
+    4,
+    4,
+    6
+   ],
+   "L07": [
+    5,
+    3,
+    3
+   ],
+   "L08": [
+    5,
+    2,
+    4
+   ],
+   "L09": [
+    6,
+    3,
+    5
+   ],
+   "L10": [
+    4,
+    2,
+    6
+   ],
+   "L11": [
+    4,
+    5,
+    2
+   ],
+   "L12": [
+    3,
+    4,
+    2
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "Colgate",
+   "Coca-Cola Zero",
+   "Quaker Oats"
+  ],
+  "reasons": {
+   "L01": "Looks like a coin, hard to read.",
+   "L02": "Cool bee logo, sporty vibe.",
+   "L03": "Fun cartoon miner, quirky letters.",
+   "L04": "Dark and fancy, not for me.",
+   "L05": "Simple and friendly, looks cheap.",
+   "L06": "Black and red, energetic.",
+   "L07": "Old uncle on the box, plain.",
+   "L08": "Toothpaste, nothing special.",
+   "L09": "Orange heart is cute, fresh.",
+   "L10": "Very loud, like a chips ad.",
+   "L11": "Calm and soft, bit boring.",
+   "L12": "Dog is nice, rest is plain."
+  }
+ },
+ {
+  "persona_id": "SP052",
+  "birth_month": "May",
+  "version": 1,
+  "ratings": {
+   "L01": [
+    4,
+    5,
+    3
+   ],
+   "L02": [
+    4,
+    3,
+    5
+   ],
+   "L03": [
+    4,
+    4,
+    3
+   ],
+   "L04": [
+    3,
+    6,
+    3
+   ],
+   "L05": [
+    5,
+    2,
+    3
+   ],
+   "L06": [
+    4,
+    4,
+    5
+   ],
+   "L07": [
+    5,
+    3,
+    2
+   ],
+   "L08": [
+    5,
+    2,
+    4
+   ],
+   "L09": [
+    5,
+    3,
+    4
+   ],
+   "L10": [
+    3,
+    2,
+    5
+   ],
+   "L11": [
+    5,
+    6,
+    3
+   ],
+   "L12": [
+    3,
+    5,
+    2
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "Natura Siberica",
+   "Colgate",
+   "Coca-Cola Zero",
+   "Quaker Oats"
+  ],
+  "reasons": {
+   "L01": "Pretty mandala, feels natural and luxe.",
+   "L02": "Bold sporty bee, casual.",
+   "L03": "Vintage drawing, kind of charming.",
+   "L04": "Black-gold, looks like luxury chocolate.",
+   "L05": "Very basic, budget shoe vibe.",
+   "L06": "Sleek black, bold red script.",
+   "L07": "Old-school breakfast, homely.",
+   "L08": "Bright red, everyday toothpaste.",
+   "L09": "Cute orange heart, playful.",
+   "L10": "Too much going on, cheap chips.",
+   "L11": "Soft teal, elegant, luxe skincare.",
+   "L12": "Classic, refined, bit serious."
+  }
+ },
+ {
+  "persona_id": "SP054",
+  "birth_month": "September",
+  "version": 1,
+  "ratings": {
+   "L01": [
+    5,
+    7,
+    4
+   ],
+   "L02": [
+    3,
+    2,
+    6
+   ],
+   "L03": [
+    5,
+    5,
+    3
+   ],
+   "L04": [
+    2,
+    7,
+    2
+   ],
+   "L05": [
+    6,
+    1,
+    3
+   ],
+   "L06": [
+    5,
+    5,
+    7
+   ],
+   "L07": [
+    7,
+    4,
+    2
+   ],
+   "L08": [
+    6,
+    1,
+    5
+   ],
+   "L09": [
+    6,
+    2,
+    5
+   ],
+   "L10": [
+    3,
+    1,
+    7
+   ],
+   "L11": [
+    4,
+    7,
+    1
+   ],
+   "L12": [
+    2,
+    7,
+    1
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "Colgate",
+   "Coca-Cola Zero",
+   "Quaker Oats"
+  ],
+  "reasons": {
+   "L01": "Beautiful ornate mandala, so classic, love it.",
+   "L02": "Bold but plain, like kids' sportswear.",
+   "L03": "Old-time drawing, feels like it has history.",
+   "L04": "Gold and black, royal.",
+   "L05": "Plain orange, cheap.",
+   "L06": "Classic script, bold red, love it.",
+   "L07": "Sweet old man, very traditional.",
+   "L08": "Common, cheap, bright.",
+   "L09": "Cute heart, but childish.",
+   "L10": "Too loud, flashy.",
+   "L11": "Elegant, calm, expensive spa.",
+   "L12": "Heritage look, since 1946, classy."
+  }
+ },
+ {
+  "persona_id": "SP055",
+  "birth_month": "January",
+  "version": 1,
+  "ratings": {
+   "L01": [
+    3,
+    5,
+    3
+   ],
+   "L02": [
+    4,
+    3,
+    5
+   ],
+   "L03": [
+    4,
+    4,
+    3
+   ],
+   "L04": [
+    3,
+    5,
+    3
+   ],
+   "L05": [
+    4,
+    3,
+    4
+   ],
+   "L06": [
+    4,
+    4,
+    5
+   ],
+   "L07": [
+    5,
+    4,
+    3
+   ],
+   "L08": [
+    5,
+    3,
+    4
+   ],
+   "L09": [
+    5,
+    3,
+    4
+   ],
+   "L10": [
+    4,
+    3,
+    5
+   ],
+   "L11": [
+    4,
+    5,
+    3
+   ],
+   "L12": [
+    3,
+    5,
+    3
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "hummel",
+   "Colgate",
+   "Coca-Cola Zero",
+   "Quaker Oats"
+  ],
+  "reasons": {
+   "L01": "Ornate, traditional, I like it.",
+   "L02": "Gym-type sporty logo.",
+   "L03": "Old drawing, has character.",
+   "L04": "Rich black and gold.",
+   "L05": "Normal shoe shop.",
+   "L06": "Classic Coke, bold.",
+   "L07": "Classic old style, warm.",
+   "L08": "Everyday, familiar.",
+   "L09": "Fresh, friendly.",
+   "L10": "Flashy chips type.",
+   "L11": "Calm, looks costly.",
+   "L12": "Classic heritage brand look."
+  }
+ },
+ {
+  "persona_id": "SP057",
+  "birth_month": "September",
+  "version": 1,
+  "ratings": {
+   "L01": [
+    3,
+    4,
+    3
+   ],
+   "L02": [
+    5,
+    4,
+    5
+   ],
+   "L03": [
+    5,
+    3,
+    4
+   ],
+   "L04": [
+    3,
+    6,
+    3
+   ],
+   "L05": [
+    5,
+    2,
+    3
+   ],
+   "L06": [
+    5,
+    4,
+    5
+   ],
+   "L07": [
+    5,
+    3,
+    2
+   ],
+   "L08": [
+    5,
+    2,
+    4
+   ],
+   "L09": [
+    6,
+    3,
+    5
+   ],
+   "L10": [
+    4,
+    2,
+    6
+   ],
+   "L11": [
+    3,
+    5,
+    2
+   ],
+   "L12": [
+    3,
+    5,
+    3
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "hummel",
+   "Colgate",
+   "Coca-Cola Zero",
+   "Quaker Oats"
+  ],
+  "reasons": {
+   "L01": "Looks like an old coin, too busy.",
+   "L02": "Football kit logo, solid and bold.",
+   "L03": "Funny miner guy, playful letters.",
+   "L04": "Looks posh, black and gold.",
+   "L05": "Plain, cheap feel.",
+   "L06": "Coke vibe, energetic.",
+   "L07": "Old man, boring breakfast.",
+   "L08": "Everyday toothpaste.",
+   "L09": "Bright and friendly.",
+   "L10": "Loud, like a chips packet.",
+   "L11": "Fancy and calm, not my thing.",
+   "L12": "Classy, dad's shirt brand vibe."
+  }
+ },
+ {
+  "persona_id": "SP058",
+  "birth_month": "November",
+  "version": 1,
+  "ratings": {
+   "L01": [
+    2,
+    5,
+    2
+   ],
+   "L02": [
+    6,
+    2,
+    6
+   ],
+   "L03": [
+    4,
+    3,
+    3
+   ],
+   "L04": [
+    2,
+    7,
+    2
+   ],
+   "L05": [
+    6,
+    1,
+    3
+   ],
+   "L06": [
+    4,
+    5,
+    7
+   ],
+   "L07": [
+    7,
+    2,
+    1
+   ],
+   "L08": [
+    6,
+    1,
+    5
+   ],
+   "L09": [
+    7,
+    2,
+    6
+   ],
+   "L10": [
+    3,
+    1,
+    7
+   ],
+   "L11": [
+    5,
+    7,
+    1
+   ],
+   "L12": [
+    2,
+    6,
+    1
+   ]
+  },
+  "attention_row": 4,
+  "brands_known": [
+   "Colgate",
+   "Coca-Cola Zero",
+   "Quaker Oats"
+  ],
+  "reasons": {
+   "L01": "Too intricate, looks like a stamp.",
+   "L02": "Cute bee, playful and sporty.",
+   "L03": "Odd miner drawing, old-fashioned.",
+   "L04": "Gold and black, luxury chocolate for sure.",
+   "L05": "Super basic, discount store.",
+   "L06": "Bold red on black, exciting.",
+   "L07": "Friendly face, but dull.",
+   "L08": "Everyday red, nothing fancy.",
+   "L09": "Cute orange heart, cheerful.",
+   "L10": "Loud and flashy.",
+   "L11": "Calm teal, looks very expensive.",
+   "L12": "Serious, old-money look."
+  }
+ }
+]
